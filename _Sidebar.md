@@ -10,3 +10,6 @@
 **Tips**
 
 - [**Tips**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Tips)
+- [**Modified kaku**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Modified-Kaku)
+
+**User experience**
