@@ -4,9 +4,9 @@
 
 ## Usage
 
-- [### Button usage](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Button-usage)
+- ### [Button usage](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Button-usage)
 
-- [### Commands](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Commands)
+- ### [Commands](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Commands)
 
 ## Tips
 
