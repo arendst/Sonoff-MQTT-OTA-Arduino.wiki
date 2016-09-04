@@ -9,4 +9,4 @@
 
 **Tips**
 
-- 
+- [**Tips**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Tips)
