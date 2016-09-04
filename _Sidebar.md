@@ -1,6 +1,6 @@
-[## Home](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki)
+## [Home](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki)
 
-[## Getting Started](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Getting-Started)
+## [Getting Started](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Getting-Started)
 
 ## Usage
 
