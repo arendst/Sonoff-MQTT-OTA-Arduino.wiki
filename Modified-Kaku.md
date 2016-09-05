@@ -28,4 +28,5 @@ ESP12-F (aliexpress)<br/>
 Capacitors and led from kaku PCA
 <br/>
 <br/>
+<br/>
 The image right shows how I mounted the ESP12-F vertically. Notice the 10k resistor from GPIO15 to the board.
