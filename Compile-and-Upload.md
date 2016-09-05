@@ -1,4 +1,4 @@
-For sonoff select from ```Tools Board Generic ESP8266 Module``` and set the following options:
+In the Arduino IDE for sonoff select from ```Tools Board Generic ESP8266 Module``` and set the following options:
 
 - Flash Mode: DIO
 - Flash Frequency: 40MHz
@@ -20,6 +20,6 @@ Verify source and upload once to sonoff using the serial connection as shown in 
 
 Verify and upload an OTA image to your web server with option ```Upload Using: OTA_upload```.
 
-Since version 1.0.26 you also may use sonoffs web server and upload the file directly.
+Since version 1.0.26 you may also use sonoffs web server and upload the file directly.
 
 Enable debug messages by selecting option Tools Debug Port: Serial.
