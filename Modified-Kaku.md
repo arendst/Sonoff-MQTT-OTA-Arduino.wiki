@@ -1,12 +1,10 @@
 <img alt="Exterior" src="https://github.com/arendst/arendst.github.io/blob/master/media/wkaku1a.jpg" height="300" align="right" /> 
-The Dutch Klik Aan Klik Uit PAR-1000 434MHz Power socket might suffer from Capacitor degeneration. In effect the power needed to engage the relay is to low. Replacing the Yellow Capacitor often solves the problem.   
-<br/>
+The Dutch Klik Aan Klik Uit PAR-1000 434MHz Power socket might suffer from Capacitor degeneration. In effect the power needed to engage the relay is to low. Replacing the Yellow Capacitor often solves the problem.
 <br/>
 <br/>
 <br/>
 <img alt="Kaku" src="https://github.com/arendst/arendst.github.io/blob/master/media/kaku2a.jpg" height="300" align="left" /> 
-I have several of these lying around and they can be used very well with sonoff functionality. As the sonoff PCA is a bit too large I decided to design my own PCA using kicad.   
-<br/>
+I have several of these lying around and they can be used very well with sonoff functionality. As the sonoff PCA is a bit too large I decided to design my own PCA using kicad.
 <br/>
 <br/>
 <br/>
@@ -15,10 +13,8 @@ During Proof of Concept I used 5V power supplies from itead. Three units were bu
 <br/>
 <br/>
 <br/>
-<br/>
 <img alt="wKaku v1.3" src="https://github.com/arendst/arendst.github.io/blob/master/media/wkaku4a.jpg" height="300" align="left" /> 
-So then I decided to select the HiLink 5V power supply as it was also favourable on other sites.   
-<br/>
+So then I decided to select the HiLink 5V power supply as it was also favourable on other sites.
 <br/>
 <br/>
 <br/>
@@ -27,8 +23,8 @@ The parts used are:
 - HiLink 5V power supply (aliexpress)
 - 5V to 3V3 step down (aliexpress)
 - 5V relay (ebay)
-- ESP12-F (aliexpress)   
-<br/>
+- ESP12-F (aliexpress)
+- Capacitors and led from kaku PCA
 <br/>
 <br/>
 <br/>
