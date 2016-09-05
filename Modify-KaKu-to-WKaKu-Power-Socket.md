@@ -25,3 +25,5 @@ Capacitors and led from kaku PCA<br/>
 2 x 1k and 1 x 10k Resistors
 
 The image on the right shows how I mounted the ESP12-F vertically. Notice the 10k resistor from GPIO15 to the board.
+
+The firmware used is sonoff without modification!
