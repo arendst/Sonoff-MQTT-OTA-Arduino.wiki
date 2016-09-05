@@ -3,9 +3,7 @@
 The Dutch Klik Aan Klik Uit PAR-1000 434MHz Power socket might suffer from Capacitor degeneration. In effect the power needed to engage the relay is to low. Replacing the Yellow Capacitor often solves the problem.
 <br/>
 <br/>
-<br/>
 I have several of these lying around and they can be used very well with sonoff functionality. As the sonoff PCA is a bit too large I decided to design my own PCA using kicad.
-<br/>
 <br/>
 <br/>
 <img alt="wKaku prototype" src="https://github.com/arendst/arendst.github.io/blob/master/media/wkaku2a.jpg" width="170" align="left" /> 
@@ -13,9 +11,7 @@ I have several of these lying around and they can be used very well with sonoff 
 During Proof of Concept I used 5V power supplies from itead. After three units were built one crashed caused by debris on the PS PCA resulting in an AC short which in turn blew the large resistor. As the selected Songle relay has the control leads close to the AC leads I also changed the relay.
 <br/>
 <br/>
-<br/>
 I decided to select the HiLink 5V power supply as it was also favourable on other sites. The relay now has the same connections as the one used in sonoff.
-<br/>
 <br/>
 <br/>
 <img alt="wKaku parts" src="https://github.com/arendst/arendst.github.io/blob/master/media/wkaku5a.jpg" width="170" align="left" /> 
@@ -27,7 +23,6 @@ HiLink 5V power supply (aliexpress)<br/>
 ESP12-F (aliexpress)<br/>
 Capacitors and led from kaku PCA
 1k and 10k Resistors
-<br/>
 <br/>
 <br/>
 The image on the right shows how I mounted the ESP12-F vertically. Notice the 10k resistor from GPIO15 to the board.
