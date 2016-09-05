@@ -18,7 +18,7 @@ So then I decided to select the HiLink 5V power supply as it was also favourable
 <br/>
 <br/>
 <br/>
-<img alt="wKaku parts" src="https://github.com/arendst/arendst.github.io/blob/master/media/wkaku5a.jpg" width="100" align="left" /> 
+<img alt="wKaku parts" src="https://github.com/arendst/arendst.github.io/blob/master/media/wkaku5a.jpg" width="180" align="left" /> 
 <img alt="wKaku pca" src="https://github.com/arendst/arendst.github.io/blob/master/media/wkaku6a.jpg" height="180" align="right" /> 
 The parts used are:<br/>
 HiLink 5V power supply (aliexpress)<br/>
