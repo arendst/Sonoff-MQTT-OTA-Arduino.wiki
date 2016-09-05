@@ -17,12 +17,12 @@ I decided to select the HiLink 5V power supply as it was also favourable on othe
 <img alt="wKaku parts" src="https://github.com/arendst/arendst.github.io/blob/master/media/wkaku5a.jpg" width="170" align="left" /> 
 <img alt="wKaku pca" src="https://github.com/arendst/arendst.github.io/blob/master/media/wkaku6b.jpg" width="170" align="right" /> 
 The parts used are:<br/>
-HiLink 5V power supply (aliexpress)<br/>
+HiLink 5V power supply HLK-PM03 (aliexpress)<br/>
 5V to 3V3 step down (aliexpress)<br/>
-5V relay (ebay)<br/>
+5V relay OJE-SH-105DM(ebay)<br/>
 ESP12-F (aliexpress)<br/>
 Capacitors and led from kaku PCA
-1k and 10k Resistors
+2 x 1k and 1 x 10k Resistors
 <br/>
 <br/>
 The image on the right shows how I mounted the ESP12-F vertically. Notice the 10k resistor from GPIO15 to the board.
