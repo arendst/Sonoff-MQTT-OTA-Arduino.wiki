@@ -16,7 +16,7 @@ The optional block shown attaches an LED to the DHT data line, so you can watch 
 Power regulator, 5V to 3.3V: search eBay for `5v/3.3v power 1117`<br>
 ESP: search eBay for `esp-01` and pick a black one<br>
 DHT22: search eBay for `dht22` ; any AM2302, DHT11 or DHT12 will do in its place; or you can omit the DHT and just use the button<br>
-Cost (2016-09-05) USB-5V-adapter: CAD$1 + DC5V->3.3V: CAD$1 + ESP01: CAD$2.62 + DHT22: CAD$3.79 = CAD$8.41 = EUR 5.82
+Cost (2016-09-05) USB-5V-adapter: CAD$1 + DC5V->3.3V: CAD$1 + ESP01: CAD$2.62 + DHT12: CAD$1.50 = CAD$6.12 = EUR 4.25
 
 This little device has two _inputs_ (DHT & button), and no _output_. You can use either the Sonoff or the ElectroDragon version of this project, but because this has no output, the following commands don't make any sense: `power, light, ledstate`. You may also want to change the `#define APP_NAME` and `#define PROJECT` to reflect that this isn't a real Sonoff.
 
