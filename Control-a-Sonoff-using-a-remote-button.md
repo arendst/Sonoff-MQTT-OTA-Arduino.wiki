@@ -8,15 +8,15 @@ So I built a small ESP-01 and a DHT22 and a push button, and used Theo's code to
 
 In other words, I'm using _one_ trivial (DHT+button) wifi device to control the _other_ (sonoff+heater relay). This technique uses Theo's flexible design, since _buttontopic_ can be made different from _topic_.
 
-Schematic: ![schematic of trivial DHT + ESP01](http://alt.pbeirne.com/images/esp_dht.png)
+### Schematic ![schematic of trivial DHT + ESP01](http://alt.pbeirne.com/images/esp_dht.png)
 NOTE: with this schematic, the DHT sensor is on GPIO2. You'll have to change the` #define DHT_PIN ` in this project's source code from 14 to 2. Also, make sure you use the `black` ESP01 with 1MB of flash; most 2016 purchases should be ok. Of course you can use an ESP12 if you wish.
 
-The optional block shown attaches an LED to the DHT data line, so you can watch when the data is being fetched from the device.
+The optional block shown attaches an LED to the DHT data line, so you can watch when the data is being fetched from the DHT device.
 
 Power supply: search eBay for `5v/3.3v power 1117`<br>
 ESP: search eBay for `esp-01` and pick a black one<br>
 DHT22: search eBay for `dht22` ; any AM2302, DHT11 or DHT12 will do in its place
 
-This little device has two _inputs_, and no _output_. You can use either the Sonoff or the ElectroDragon verion of this project, but because this has no output, the following commands don't make any sense: `power, light, ledstate`. 
+This little device has two _inputs_, and no _output_. You can use either the Sonoff or the ElectroDragon version of this project, but because this has no output, the following commands don't make any sense: `power, light, ledstate`. You may also want to change the `#define APP_NAME` and `#define PROJECT` to reflect that this isn't a real Sonoff.
 
 Pat B
