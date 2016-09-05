@@ -4,12 +4,8 @@ The Dutch Klik Aan Klik Uit PAR-1000 434MHz Power socket might suffer from Capac
 <br/>
 <br/>
 <br/>
-<br/>
-<br/>
 <img alt="Kaku" src="https://github.com/arendst/arendst.github.io/blob/master/media/kaku2a.jpg" height="300" align="left" /> 
 I have several of these lying around and they can be used very well with sonoff functionality. As the sonoff PCA is a bit too large I decided to design my own PCA using kicad.   
-<br/>
-<br/>
 <br/>
 <br/>
 <br/>
@@ -20,12 +16,8 @@ During Proof of Concept I used 5V power supplies from itead. Three units were bu
 <br/>
 <br/>
 <br/>
-<br/>
-<br/>
 <img alt="wKaku v1.3" src="https://github.com/arendst/arendst.github.io/blob/master/media/wkaku4a.jpg" height="300" align="left" /> 
 So then I decided to select the HiLink 5V power supply as it was also favourable on other sites.   
-<br/>
-<br/>
 <br/>
 <br/>
 <br/>
@@ -40,7 +32,5 @@ The parts used are:
 <br/>
 <br/>
 <br/>
-<br/>
-<br/>
 <img alt="wKaku parts" src="https://github.com/arendst/arendst.github.io/blob/master/media/wkaku6a.jpg" height="300" align="left" /> 
-The image to the right shows how I mounted the ESP12-F vertically. Notice the 10k resistor from GPIO15 to the board.
+The image left shows how I mounted the ESP12-F vertically. Notice the 10k resistor from GPIO15 to the board.
