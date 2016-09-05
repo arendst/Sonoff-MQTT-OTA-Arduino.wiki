@@ -28,5 +28,7 @@ The parts used are:
 <br/>
 <br/>
 <br/>
-<img alt="wKaku parts" src="https://github.com/arendst/arendst.github.io/blob/master/media/wkaku6a.jpg" height="300" align="left" /> 
+<br/>
+<br/>
+<img alt="wKaku parts" src="https://github.com/arendst/arendst.github.io/blob/master/media/wkaku6a.jpg" height="200" align="left" /> 
 The image left shows how I mounted the ESP12-F vertically. Notice the 10k resistor from GPIO15 to the board.
