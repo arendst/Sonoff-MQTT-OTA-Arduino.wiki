@@ -8,7 +8,11 @@ So I built a small ESP-01 and a DHT22 and a push button, and used Theo's code to
 
 In other words, I'm using _one_ trivial (DHT+button) wifi device to control the _other_ (sonoff+heater relay). This technique uses Theo's flexible design, since _buttontopic_ can be made different from _topic_.
 
-Schematic: 
-NOTE: with this schematic, the DHT sensor is on GPIO2. You'll have to change the` #define DHT_PIN `from 14 to 2. 
+Schematic: ![schematic of trivial DHT + ESP01](http://alt.pbeirne.com/images/esp_dht.png)
+NOTE: with this schematic, the DHT sensor is on GPIO2. You'll have to change the` #define DHT_PIN ` in this project's source code from 14 to 2. Also, make sure you use the `black` ESP01 with 1MB of flash; most 2016 purchases should be ok. Of course you can use an ESP12 if you wish.
+
+Power supply: search eBay for `5v/3.3v power 1117`<br>
+ESP: search eBay for `esp-01` and pick a black one<br>
+DHT22: search eBay for `dht22` ; any AM2302 or DHT12 will do in its place
 
 Pat B
