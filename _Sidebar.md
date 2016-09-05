@@ -11,7 +11,7 @@
 
 **Tips**
 - [**Tips**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Tips)
-- [**Modified Kaku**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Modified-Kaku)
+- [**Modified Kaku**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Modify-KaKu-to-WKaKu-Power-Socket)
 
 **User Experience**
 - [**Remote Button**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Control-a-Sonoff-using-a-remote-button)
