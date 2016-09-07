@@ -13,6 +13,6 @@ Since it's original conception the following features have evolved:
 - The button can send a different MQTT message defined with ```buttontopic```
 - In addition to Smartconfig a Wifi manager is also available
 - A web server provides control of Sonoff and contains a firmware upload facility
-- Support for Electrodragon controlling relay 2 by button 1 only
+- Support for Electrodragon controlling relay 1 by button 1
 - Support for DHTxx on GPIO14 or DS18B20 on GPIO04 temperature sensors
 - Telemetry data can be send using optional different prefix from status messages
