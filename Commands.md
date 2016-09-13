@@ -95,8 +95,13 @@ otaurl 1 | | Reset otaurl to ```user_config.h``` value
 otaurl your-otaurl | | Set otaurl
 upgrade 1 | | Download ota firmware from your web server and restart
 upload 1 | 1.0.23 | Download ota firmware from your web server and restart
-smartconfig 1 | | Start smart config for 1 minute
-smartconfig 2 | 1.0.22 | Start wifi manager (web server at 192.168.4.1)
+smartconfig 1 | | (Deprecated - use wificonfig) Start smart config for 1 minute
+smartconfig 2 | 1.0.22 | (Deprecated - use wificonfig) Start wifi manager (web server at 192.168.4.1)
+wificonfig | 1.0.32 | Show current config tool
+wificonfig 0 | 1.0.32 | Start current config tool
+wificonfig 1 | 1.0.32 | Start smart config for 1 minute and set as current config tool
+wificonfig 2 | 1.0.32 | Start wifi manager (web server at 192.168.4.1) and set as current config tool
+wificonfig 3 | 1.0.32 | Start WPS config for 1 minute and set as current config tool
 
 The following commands are recognised by topic only:
 

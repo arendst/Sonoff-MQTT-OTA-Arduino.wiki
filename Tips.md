@@ -1,4 +1,3 @@
 - To aid in finding the IP address of sonoff the network name will be ```<MQTT_TOPIC>-<last 4 decimal chars of MAC address>```. So the default name is ```sonoff-1234```. Another option is MQTT command ```status 5```.
 - Use the group topic to address several sonoffs with one (restricted) MQTT command.
 - Using the Arduino IDE set to 115200 baud and both NL & CR maximum serial output is enabled by command ```seriallog 4```.
-- Toggle between Wifi smartconfig and Wifi manager by pressing the button once to restart sonoff.
