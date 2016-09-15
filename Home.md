@@ -1,11 +1,11 @@
 <img alt="Sonoff" src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff.jpg" height="200" align="right" /> 
 ## Sonoff-MQTT-OTA-Arduino
 Provide ESP8266 based [itead Sonoff](https://www.itead.cc/sonoff-wifi-wireless-switch.html) and [itead Sonoff TH10/TH16](https://www.itead.cc/sonoff-th.html) with Serial, Web, MQTT and 'Over the Air' or OTA firmware using Arduino IDE.
-<br/><br/>
-<img alt="Sonoff" src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff_th.jpg" height="320" align="right" /> 
+
 ## Features
 Since it's original conception the following features have evolved:
 - Control of Sonoff or [Electrodragon](http://www.electrodragon.com/product/wifi-iot-relay-board-based-esp8266/) relay by Serial, MQTT or HTTP commands
+<img alt="Sonoff" src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff_th.jpg" height="320" align="right" /> 
 - Multiple Sonoffs can be addressed by ```grouptopic```
 - Firmware upload by OTA or via web page upload
 - Status messages have been expanded
