@@ -102,6 +102,12 @@ wificonfig 0 | 1.0.32 | Start current config tool
 wificonfig 1 | 1.0.32 | Start smart config for 1 minute and set as current config tool
 wificonfig 2 | 1.0.32 | Start wifi manager (web server at 192.168.4.1) and set as current config tool
 wificonfig 3 | 1.0.32 | Start WPS config for 1 minute and set as current config tool
+savedata | 1.0.35 | Save parameter changes and show current state as Manual, On or every x seconds
+savedata on | 1.0.35 | (default) Save parameter changes every second
+savedata off | 1.0.35 | Save parameter changes only manually
+savedata 1 | 1.0.35 | (default) Save parameter changes every second
+savedata 0 | 1.0.35 | Save parameter changes only manually
+savedata your-secs | 1.0.35 | Save parameter changes between every 2 and 3600 seconds
 
 The following commands are recognised by topic only:
 
