@@ -19,12 +19,12 @@ Verify source and upload once to sonoff using the serial connection as shown in 
 **Do not connect AC power during the flash cable connection**. 
 
 <img alt="Dual GPIO0 grounded" src="https://github.com/arendst/arendst.github.io/blob/master/media/dual1a.jpg" height="260" align="right"/> 
-Programming the Sonoff Dual is more difficult as the button is not connected to GPIO0, needed to put the ESP8266 in programming mode.
+### Sonoff dual
+Programming the Sonoff Dual is more difficult as the button is not connected to GPIO0 which is needed to put the ESP8266 in programming mode during power up.
 
-I suggest to solder a 4 pin header to the board to use for the serial connection.
+I suggest to solder a 4 pin header for the serial interface and as shown in the image on the right use the small inter layer VIA to ground GPIO0 using the GND pin from the button 0 and button 1 header.
 
-In the right image I used the small inter layer VIA to ground GPIO0 using the GND pin from the button 0 and button 1 header.
-
+### Upload image
 Verify and upload an OTA image to your web server with option ```Upload Using: OTA_upload```.
 
 Since version 1.0.26 you may also use sonoffs web server and upload the file directly.
