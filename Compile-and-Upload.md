@@ -13,7 +13,7 @@ In the Arduino IDE for sonoff select from ```Tools Board Generic ESP8266 Module`
 
 Update ```user_config.h``` with your specific Wifi and MQTT parameters.
 
-<img alt="Connection diagram" src="https://github.com/arendst/arendst.github.io/blob/master/media/ProgramESP8266.jpg" height="260" /> 
+<img alt="Connection diagram" src="https://github.com/arendst/arendst.github.io/blob/master/media/ProgramESP8266.jpg" height="260" /><br/> 
 Verify source and upload once to sonoff using the serial connection as shown in [Peter Scargill's blog](http://tech.scargill.net/itead-slampher-and-sonoff). 
 
 **Do not connect AC power during the flash cable connection**. 
