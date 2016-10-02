@@ -1,4 +1,4 @@
-The firmware supports **serial**, **MQTT** and **Web** Man Machine interface. The serial interface is set to 115200 bps. The MQTT commands are constructed as ```cmnd/sonoff/<command>```. 
+The firmware supports a **serial**, **MQTT** and **Web** Man Machine interface. The serial interface is set to 115200 bps except for Sonoff Dual where it is set to 19200 bps. The MQTT commands are constructed as ```cmnd/sonoff/<command>```. Version 2.0.0 allows commands like ```cmnd/sonoff/1/<command>``` to address a specific relay where applicable.
 
 The following commands are recognised by both topic and grouptopic:
 
