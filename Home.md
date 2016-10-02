@@ -3,13 +3,13 @@
 Provide ESP8266 based Sonoff, Sonoff Dual, Sonoff TH10/TH16 and ElectroDragon IoT Relay with Serial, Web and MQTT control allowing 'Over the Air' or OTA firmware updates using Arduino IDE.
 
 ## Supported hardware devices
+<img alt="Sonoff" src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff_th.jpg" height="320" align="right" /> 
 Version 2.0.0 supports provides the following devices with Serial, Web and MQTT control:
 - [itead Sonoff](https://www.itead.cc/sonoff-wifi-wireless-switch.html)
 - [itead Sonoff Dual controlling both relays](https://www.itead.cc/sonoff-dual.html)
 - [itead Sonoff TH10/TH16 with temperature sensor](https://www.itead.cc/sonoff-th.html)
 - [Electrodragon IoT Relay Board but relay 1 only](http://www.electrodragon.com/product/wifi-iot-relay-board-based-esp8266/)
 
-<img alt="Sonoff" src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff_th.jpg" height="320" align="right" /> 
 ## Features
 The following features are available:
 - Multiple devices can be addressed by ```grouptopic```
