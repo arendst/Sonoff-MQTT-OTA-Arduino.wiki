@@ -24,6 +24,8 @@ Programming the Sonoff Dual is more difficult as the button is not connected to 
 
 I suggest to solder a 4 pin header for the serial interface as shown in the image on the right (the vertical connector) and use the small inter layer VIA to ground GPIO0 using the GND pin from the button 0 and button 1 header.
 
+The 4 pin header in the middle, which is not present initially, is currently not needed until I find out what it is used for...
+
 ### Upload image
 Verify and upload an OTA image to your web server with option ```Upload Using: OTA_upload```.
 
