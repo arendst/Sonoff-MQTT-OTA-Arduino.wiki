@@ -13,8 +13,8 @@ In the Arduino IDE for sonoff select from ```Tools Board Generic ESP8266 Module`
 
 Update ```user_config.h``` with your specific Wifi and MQTT parameters.
 
-Verify source and upload once to sonoff using the serial connection as shown in [Peter Scargill's blog](http://tech.scargill.net/itead-slampher-and-sonoff). 
 <img alt="Connection diagram" src="https://github.com/arendst/arendst.github.io/blob/master/media/ProgramESP8266.jpg" height="260" /> 
+Verify source and upload once to sonoff using the serial connection as shown in [Peter Scargill's blog](http://tech.scargill.net/itead-slampher-and-sonoff). 
 
 **Do not connect AC power during the flash cable connection**. 
 
@@ -22,7 +22,7 @@ Verify source and upload once to sonoff using the serial connection as shown in 
 <img alt="Dual GPIO0 grounded" src="https://github.com/arendst/arendst.github.io/blob/master/media/dual2a.jpg" height="260" align="right" /> 
 Programming the Sonoff Dual is more difficult as the button is not connected to GPIO0 which is needed to put the ESP8266 in programming mode during power up.
 
-I suggest to solder a 4 pin header for the serial interface and as shown in the image on the right use the small inter layer VIA to ground GPIO0 using the GND pin from the button 0 and button 1 header.
+I suggest to solder a 4 pin header for the serial interface and as shown in the image on the right (the vertical connector) and use the small inter layer VIA to ground GPIO0 using the GND pin from the button 0 and button 1 header.
 
 ### Upload image
 Verify and upload an OTA image to your web server with option ```Upload Using: OTA_upload```.
