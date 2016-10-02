@@ -14,7 +14,7 @@ Version 2.0.0 supports provides the following devices with Serial, Web and MQTT 
 The following features are available:
 - Multiple devices can be addressed by ```grouptopic```
 - Firmware upload by OTA or via web page upload
-- Status messages have been expanded
+- Expanded Status messages
 - UDP syslog messages can be filtered on program name starting with ```ESP-```
 - The button can send a different MQTT message defined with ```buttontopic```
 - Initial Wifi setup by user_config.h, Serial, Smartconfig, Wifi manager or WPS config
