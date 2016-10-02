@@ -1,6 +1,6 @@
 The button on sonoff provides the following features
 
-# Version 2.0.0 and up:
+### Version 2.0.0 and up:
 
 - a short press toggles the relay either directly or by sending a MQTT message like ```cmnd/sonoff/1/light 2```. This will blink the LED twice and sends a MQTT status message like ```stat/sonoff/LIGHT on```
 - two short presses toggles the relay. This will blink the LED twice and sends a MQTT status message like ```stat/sonoff/POWER on```. For Sonoff Dual this will switch relay 2.
@@ -11,7 +11,7 @@ The button on sonoff provides the following features
 - seven short presses start OTA download of firmware. The green LED is lit during the update
 - pressing the button for over four seconds resets settings to defaults as defined in ```user_config.h``` and restarts the device
 
-# Version 1.0.35 down to 1.0.32:
+### Version 1.0.35 down to 1.0.32:
 
 - a short press toggles the relay either directly or by sending a MQTT message like ```cmnd/sonoff/light 2```. This will blink the LED twice and sends a MQTT status message like ```stat/sonoff/LIGHT on```
 - two short presses toggles the relay. This will blink the LED twice and sends a MQTT status message like ```stat/sonoff/POWER on```
@@ -22,7 +22,7 @@ The button on sonoff provides the following features
 - seven short presses start OTA download of firmware. The green LED is lit during the update
 - pressing the button for over four seconds resets settings to defaults as defined in ```user_config.h``` and restarts the device
 
-# Version 1.0.31 down to 1.0.22:
+### Version 1.0.31 down to 1.0.22:
 
 - a short press toggles the relay either directly or by sending a MQTT message like ```cmnd/sonoff/light 2```. This will blink the LED twice and sends a MQTT status message like ```stat/sonoff/LIGHT on```
 - two short presses toggles the relay. This will blink the LED twice and sends a MQTT status message like ```stat/sonoff/POWER on```
@@ -32,7 +32,7 @@ The button on sonoff provides the following features
 - six short presses start OTA download of firmware. The green LED is lit during the update
 - pressing the button for over four seconds resets settings to defaults as defined in ```user_config.h``` and restarts the device
 
-# Version 1.0.21 and down:
+### Version 1.0.21 and down:
 
 - a short press toggles the relay either by sending a MQTT message like ```cmnd/sonoff/light 2``` or directly. This will blink the LED twice and sends a MQTT status message like ```stat/sonoff/LIGHT on```
 - two short presses toggles the relay. This will blink the LED twice and sends a MQTT status message like ```stat/sonoff/POWER on```
