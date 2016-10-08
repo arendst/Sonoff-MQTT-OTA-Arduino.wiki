@@ -28,12 +28,12 @@ SSId 1 | | Reset Wifi SSId to ```user_config.h``` value and restart
 SSId \<your-ssid\> | | Set Wifi SSId and restart
 Password | | Show current Wifi password
 Password 1 | | Reset Wifi password to ```user_config.h``` value and restart
-Password your-password | | Set Wifi password and restart
+Password \<your-password\> | | Set Wifi password and restart
 TelePeriod | 1.0.28 | Show current telemetry period in seconds
 TelePeriod off | 1.0.28 | Disable telemetry messages
 TelePeriod 0 | 1.0.28 | Disable telemetry messages
 TelePeriod 1 | 1.0.28 | Reset telemetry period to ```user_config.h``` value
-TelePeriod your-secs | 1.0.28 | Set telemetry period between 2 and 3600 seconds
+TelePeriod \<your-secs\> | 1.0.28 | Set telemetry period between 2 and 3600 seconds
 Status | | Show abbreviated status information
 Status 0 | 1.0.15 | Show all status information
 Status 1 | | Show more status information
@@ -60,13 +60,13 @@ SysLog 3 | 1.0.7 | Show error, info and debug messages
 SysLog 4 | 1.0.7 | Show all messages
 LogHost | 1.0.7 | Show current syslog host
 LogHost 1 | 1.0.7 | Reset syslog host to ```user_config.h``` value
-LogHost your-host | 1.0.7 | Set syslog host
+LogHost \<your-host\> | 1.0.7 | Set syslog host
 LogPort | 1.0.26 | Show current syslog port
 LogPort 1 | 1.0.26 | Reset syslog port to ```user_config.h``` value
-LogPort your-port | 1.0.26 | Set syslog port between 2 and 32766
+LogPort \<your-port\> | 1.0.26 | Set syslog port between 2 and 32766
 GroupTopic | | Show current MQTT group topic
 GroupTopic 1 | | Reset MQTT group topic to ```user_config.h``` value and restart
-GroupTopic your-grouptopic | | Set MQTT group topic and restart
+GroupTopic \<your-grouptopic\> | | Set MQTT group topic and restart
 Timezone | | Show current timezone
 Timezone -12 .. 12 | | Set timezone
 Timezone 99 | 1.0.20 | Use Daylight Saving parameters from ```user_config.h```
@@ -76,23 +76,23 @@ Reset 1 | | Reset sonoff parameters to ```user_config.h``` values and restart
 Reset 2 | 1.0.9 | Erase flash, reset sonoff parameters to ```user_config.h``` values and restart
 MqttHost | | Show current MQTT host
 MqttHost 1 | | Reset MQTT host to ```user_config.h``` value and restart
-MqttHost your-host | | Set MQTT host and restart
+MqttHost \<your-host\> | | Set MQTT host and restart
 MqttPort | 1.0.22 | Show current MQTT port
 MqttPort 1 | 1.0.22 | Reset MQTT port to ```user_config.h``` value and restart
-MqttPort your-port | 1.0.22 | Set MQTT port between 2 and 32766 and restart
+MqttPort \<your-port\> | 1.0.22 | Set MQTT port between 2 and 32766 and restart
 MqttUser | 1.0.22 | Show current MQTT user name
 MqttUser 1 | 1.0.22 | Reset MQTT user name to ```user_config.h``` value and restart
-MqttUser your-user | 1.0.22 | Set MQTT user name and restart
+MqttUser \<your-user\> | 1.0.22 | Set MQTT user name and restart
 MqttPassword | 1.0.22 | Show current MQTT password
 MqttPassword 1 | 1.0.22 | Reset MQTT password to ```user_config.h``` value and restart
-MqttPassword your-password | 1.0.22 | Set MQTT password and restart
+MqttPassword \<your-password\> | 1.0.22 | Set MQTT password and restart
 WebServer | 1.0.23 | Show current web server state
 WebServer 0 | 1.0.23 | Stop web server
 WebServer 1 | 1.0.23 | Start web server in user mode
 WebServer 2 | 1.0.23 | Start web server in admin mode
 OtaUrl | | Show current otaurl
 OtaUrl 1 | | Reset otaurl to ```user_config.h``` value
-OtaUrl your-otaurl | | Set otaurl
+OtaUrl \<your-otaurl\> | | Set otaurl
 Upgrade 1 | | Download ota firmware from your web server and restart
 Upload 1 | 1.0.23 | Download ota firmware from your web server and restart
 SmartConfig 1 | | (Deprecated - use wificonfig) Start smart config for 1 minute
@@ -107,7 +107,7 @@ SaveData on | 1.0.35 | (default) Save parameter changes every second
 SaveData off | 1.0.35 | Save parameter changes only manually
 SaveData 1 | 1.0.35 | (default) Save parameter changes every second
 SaveData 0 | 1.0.35 | Save parameter changes only manually
-SaveData your-secs | 1.0.35 | Save parameter changes between every 2 and 3600 seconds
+SaveData \<your-secs\> | 1.0.35 | Save parameter changes between every 2 and 3600 seconds
 SaveState | 2.0.3 | Show current SaveState state
 SaveState on | 2.0.3 | (default) Save power changes and set relay after restart
 SaveState off | 2.0.3 | Do not save power changes and do not set relay after restart
@@ -123,14 +123,14 @@ Command | Version | Description
 ------- | ------- | -----------
 Hostname | 1.0.26 | Show current hostname
 Hostname 1 | 1.0.26 | Reset hostname to ```user_config.h``` value and restart
-Hostname your-host | 1.0.26 | Set hostname and restart
+Hostname \<your-host\> | 1.0.26 | Set hostname and restart
 MqttClient | 1.0.22 | Show current MQTT client
 MqttClient 1 | 1.0.22 | Reset MQTT client to ```user_config.h``` value and restart
-MqttClient your-client | 1.0.22 | Set MQTT client and restart. May use wildcard %06X to be replaced by last six characters of MAC address
+MqttClient \<your-client\> | 1.0.22 | Set MQTT client and restart. May use wildcard %06X to be replaced by last six characters of MAC address
 Topic | | Show current MQTT topic
 Topic 1 | | Reset MQTT topic to ```user_config.h``` value and restart
-Topic your-topic | | Set MQTT topic  AND button topic and restart
+Topic \<your-topic\> | | Set MQTT topic  AND button topic and restart
 ButtonTopic | 1.0.10 | Show current MQTT button topic
 ButtonTopic 0 | 1.0.10 | Disable use of MQTT button topic
 ButtonTopic 1 | 1.0.10 | Set MQTT button topic to MQTT topic as defined in ```user_config.h```
-ButtonTopic your-topic | 1.0.10 | Set MQTT button topic
+ButtonTopic \<your-topic\> | 1.0.10 | Set MQTT button topic
