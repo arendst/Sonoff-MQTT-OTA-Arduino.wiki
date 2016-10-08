@@ -25,7 +25,7 @@ LedState 1 | 1.0.13 | Show power state on led
 LedState 0 | 1.0.13 | Do not show power state on led
 SSId | | Show current Wifi SSId
 SSId 1 | | Reset Wifi SSId to ```user_config.h``` value and restart
-SSId your-ssid | | Set Wifi SSId and restart
+SSId \<your-ssid\> | | Set Wifi SSId and restart
 Password | | Show current Wifi password
 Password 1 | | Reset Wifi password to ```user_config.h``` value and restart
 Password your-password | | Set Wifi password and restart
