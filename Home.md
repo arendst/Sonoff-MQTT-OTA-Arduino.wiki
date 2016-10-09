@@ -6,8 +6,10 @@ Provide ESP8266 based Sonoff, Sonoff Dual, Sonoff TH10/TH16 and ElectroDragon Io
 Version 2.0 supports the following devices with Serial, Web and MQTT control:
 <img alt="Sonoff" src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff_th.jpg" height="320" align="right" /> 
 - [itead Sonoff](https://www.itead.cc/sonoff-wifi-wireless-switch.html)
+- [itead Sonoff SV](https://www.itead.cc/sonoff-sv.html)
 - [itead Sonoff Dual controlling both relays](https://www.itead.cc/sonoff-dual.html)
 - [itead Sonoff TH10/TH16 with temperature sensor](https://www.itead.cc/sonoff-th.html)
+- [itead S20 Smart Socket](https://www.itead.cc/smart-home/smart-socket-eu.html)
 - [Electrodragon IoT Relay Board but relay 1 only](http://www.electrodragon.com/product/wifi-iot-relay-board-based-esp8266/)
 
 ## Features
