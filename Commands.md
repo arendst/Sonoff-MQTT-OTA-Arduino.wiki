@@ -43,6 +43,7 @@ Status 4 | 1.0.8 | Show memory information
 Status 5 | 1.0.9 | Show network information
 Status 6 | 1.0.14 | Show MQTT information
 Status 7 | 1.0.20 | Show Real Time Clock information
+Status 8 | 2.0.5 | (Sonoff Pow only) Show Power usage
 SerialLog 0 | 1.0.7 | Disable serial logging
 SerialLog 1 | 1.0.7 | Show only error messages
 SerialLog 2 | 1.0.7 | Show error and info messages
@@ -116,6 +117,13 @@ SaveState 0 | 2.0.3 | Do not save power changes and do not set relay after resta
 ButtonRetain | 2.0.3 | Show current button MQTT retain flag state
 ButtonRetain on | 2.0.3 | Set ButtonTopic to Topic and enable MQTT retain flag on button press
 ButtonRetain off | 2.0.3 | (default) Disable use of MQTT retain flag
+ButtonRetain 1 | 2.0.3 | Set ButtonTopic to Topic and enable MQTT retain flag on button press
+ButtonRetain 0 | 2.0.3 | (default) Disable use of MQTT retain flag
+MqttUnits | 2.0.5 | Show current MqttUnits state
+MqttUnits on | 2.0.5 | Add units to MQTT messages
+MqttUnits off | 2.0.5 | (default) Do not show units to MQTT messages
+MqttUnits 1 | 2.0.5 | Add units to MQTT messages
+MqttUnits 0 | 2.0.5 | (default) Do not show units to MQTT messages
 
 The following commands are recognised by topic only:
 
