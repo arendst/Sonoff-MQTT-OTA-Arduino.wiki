@@ -1,5 +1,12 @@
 The firmware supports a **serial**, **MQTT** and **Web** Man Machine interface. The serial interface is set to 115200 bps except for Sonoff Dual where it is set to 19200 bps. The MQTT commands are constructed as ```cmnd/sonoff/<command>``` and are NOT case sensitive. Version 2.0.0 allows commands like ```cmnd/sonoff/1/<command>``` to address a specific relay where applicable.
 
+The following command tables are available:
+- Commands recognised by both topic and grouptopic
+- Commands recognised by topic only
+- Additional Commands recognised by Sonoff Pow only
+
+
+### Topic and Grouptopic
 The following commands are recognised by both topic and grouptopic:
 
 Command | Version | Description
@@ -44,6 +51,7 @@ Status 5 | 1.0.9 | Show network information
 Status 6 | 1.0.14 | Show MQTT information
 Status 7 | 1.0.20 | Show Real Time Clock information
 Status 8 | 2.0.5 | (Sonoff Pow only) Show Power usage
+Status 9 | 2.0.6 | (Sonoff Pow only) Show Power thresholds
 SerialLog 0 | 1.0.7 | Disable serial logging
 SerialLog 1 | 1.0.7 | Show only error messages
 SerialLog 2 | 1.0.7 | Show error and info messages
@@ -125,6 +133,8 @@ MqttUnits off | 2.0.5 | (default) Do not show units to MQTT messages
 MqttUnits 1 | 2.0.5 | Add units to MQTT messages
 MqttUnits 0 | 2.0.5 | (default) Do not show units to MQTT messages
 
+
+### Topic only
 The following commands are recognised by topic only:
 
 Command | Version | Description
@@ -142,3 +152,36 @@ ButtonTopic | 1.0.10 | Show current MQTT button topic
 ButtonTopic 0 | 1.0.10 | Disable use of MQTT button topic
 ButtonTopic 1 | 1.0.10 | Set MQTT button topic to MQTT topic as defined in ```user_config.h```
 ButtonTopic \<your-topic\> | 1.0.10 | Set MQTT button topic
+
+
+### Sonoff Pow additions
+The following additional commands are recognised by Sonoff Pow only:
+
+Command | Version | Description
+------- | ------- | -----------
+Status 8 | 2.0.5 | Show Power usage
+Status 9 | 2.0.6 | Show Power thresholds
+PowerLow | 2.0.6 | Show current power low threshold value
+PowerLow off | 2.0.6 | (default) Disable power low threshold
+PowerLow 0 | 2.0.6 | (default) Disable power low threshold
+PowerLow \<watt\> | 2.0.6 | Set power low threshold value
+PowerHigh | 2.0.6 | Show current power high threshold value
+PowerHigh off | 2.0.6 | (default) Disable power high threshold
+PowerHigh 0 | 2.0.6 | (default) Disable power high threshold
+PowerHigh \<watt\> | 2.0.6 | Set power high threshold value
+VoltageLow | 2.0.6 | Show current voltage low threshold value
+VoltageLow off | 2.0.6 | (default) Disable voltage low threshold
+VoltageLow 0 | 2.0.6 | (default) Disable voltage low threshold
+VoltageLow \<voltage\> | 2.0.6 | Set voltage low threshold value
+VoltageHigh | 2.0.6 | Show current voltage high threshold value
+VoltageHigh off | 2.0.6 | (default) Disable voltage high threshold
+VoltageHigh 0 | 2.0.6 | (default) Disable voltage high threshold
+VoltageHigh \<voltage\> | 2.0.6 | Set voltage high threshold value
+CurrentLow | 2.0.6 | Show current current low threshold value
+CurrentLow off | 2.0.6 | (default) Disable current low threshold
+CurrentLow 0 | 2.0.6 | (default) Disable current low threshold
+CurrentLow \<milliamps\> | 2.0.6 | Set current low threshold value
+CurrentHigh | 2.0.6 | Show current current high threshold value
+CurrentHigh off | 2.0.6 | (default) Disable current high threshold
+CurrentHigh 0 | 2.0.6 | (default) Disable current high threshold
+CurrentHigh \<milliamps\> | 2.0.6 | Set current high threshold value

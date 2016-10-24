@@ -8,6 +8,7 @@ Sonoff responds to the following MQTT commands:
 - show status information by ```cmnd/sonoff/status 1```.
 - The button can send a MQTT message to the broker that in turn will switch the relay. To configure this you need to perform ```cmnd/sonoff/ButtonTopic sonoff``` where sonoff equals to Topic. The message can also be provided with the retain flag by ```cmnd/sonoff/ButtonRetain on```.
 - Sonoff Pow status can be retreived with command ```cmnd/sonoff/status 8``` or periodically every 5 minutes using ```cmnd/sonoff/TelePeriod 300```. If units are wanted execute command ```cmnd/sonoff/MqttUnits on```.
+- When a Sonoff Pow threshold like PowerLow has been met a message ```tele/sonoff/POWER_LOW ON``` will be send. When the error is corrected a message ```tele/sonoff/POWER_LOW OFF``` will be send.
 
 Most MQTT commands will result in a status feedback like ```stat/sonoff/POWER ON```.
 
