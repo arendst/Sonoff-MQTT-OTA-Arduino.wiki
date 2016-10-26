@@ -33,7 +33,7 @@ The picture on the right, provided by ThomDietrich, shows how to program the S20
 Remember that during programming the Smart Socket is **NOT** connected to mains.
 
 ### Sonoff Pow - WARNING
-<img alt="Sonoff Pow Bricked" src="https://github.com/arendst/arendst.github.io/blob/master/media/pow1.jpg" height="220" align="right" /> 
+<img alt="Sonoff Pow Bricked" src="https://github.com/arendst/arendst.github.io/blob/master/media/pow1.jpg" width="200" align="right" /> 
 Trying to program the Sonoff Pow [comrade MySKU](http://mysku.ru/blog/china-stores/45762.html) learned the hard way how to brick it.
 
 As the Sonoff Pow power monitoring hardware connects AC power to the logic ground of the ESP8266 it is utterly mandatory to **NOT CONNECT AC POWER WHILE SERIAL CONNECTION IS BEING USED**.
