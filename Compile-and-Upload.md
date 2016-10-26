@@ -18,7 +18,7 @@ Verify source and upload once to sonoff using the serial connection as shown in 
 
 **Do not connect AC power during the flash cable connection**. 
 
-### Sonoff dual
+### Sonoff Dual
 <img alt="Dual GPIO0 grounded" src="https://github.com/arendst/arendst.github.io/blob/master/media/dual2a.jpg" height="260" align="right" /> 
 Programming the Sonoff Dual is more difficult as the button is not connected to GPIO0 which is needed to put the ESP8266 in programming mode during power up.
 
@@ -31,6 +31,14 @@ The 4 pin header in the middle, which is normally not present, is not needed but
 The picture on the right, provided by ThomDietrich, shows how to program the S20 Smart Socket powered by the FTDI USB converter.
 
 Remember that during programming the Smart Socket is **NOT** connected to mains.
+
+### Sonoff Pow - WARNING
+<img alt="Sonoff Pow Bricked" src="https://github.com/arendst/arendst.github.io/blob/master/media/pow1.jpg" height="320" align="right" /> 
+Trying to program the Sonoff Pow [comrade MySKU](http://mysku.ru/blog/china-stores/45762.html) learned the hard way how to brick it.
+
+As the Sonoff Pow power monitoring hardware connects AC power to the logic ground of the ESP8266 it is utterly mandatory to **NOT CONNECT AC POWER WHILE SERIAL CONNECTION IS BEING USED**.
+
+During both AC connection and serial connection you may connect the life AC wire with your PC's DC ground leading to power shorts and broken Sonoff Pow as MySKU has experienced.
 
 ### Upload image
 Verify and upload an OTA image to your web server with option ```Upload Using: OTA_upload```.
