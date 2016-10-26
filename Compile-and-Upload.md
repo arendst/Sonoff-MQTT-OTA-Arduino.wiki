@@ -38,7 +38,7 @@ Trying to program the Sonoff Pow [comrade MySKU](http://mysku.ru/blog/china-stor
 
 As the Sonoff Pow power monitoring hardware connects AC power to the logic ground of the ESP8266 it is utterly mandatory to **NOT CONNECT AC POWER WHILE SERIAL CONNECTION IS BEING USED**.
 
-During both AC connection and serial connection you may connect the life AC wire with your PC's DC ground leading to power shorts and broken Sonoff Pow as MySKU has experienced.
+During both AC connection and Serial connection you may connect the life AC wire with your PC's DC ground leading to a power short, broken Sonoff Pow and laptop Power Supply as MySKU has experienced.
 
 ### Upload image
 Verify and upload an OTA image to your web server with option ```Upload Using: OTA_upload```.
