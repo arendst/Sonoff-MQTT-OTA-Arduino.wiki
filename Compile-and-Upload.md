@@ -27,7 +27,7 @@ I suggest to solder a 4 pin header for the serial interface as shown in the imag
 The 4 pin header in the middle, which is normally not present, is not needed but might be used in programming the ESP8266 as there must be a better way for itead to get the initial code loaded ...
 
 ### S20 Smart Socket
-<img alt="S20 Smart Socket" src="https://github.com/arendst/arendst.github.io/blob/master/media/s20a.jpg" height="220" align="right" /> 
+<img alt="S20 Smart Socket" src="https://github.com/arendst/arendst.github.io/blob/master/media/s20b.jpg" height="220" align="right" /> 
 The picture on the right, provided by ThomDietrich, shows how to program the S20 Smart Socket powered by the FTDI USB converter.
 
 Remember that during programming the Smart Socket is **NOT** connected to mains.
