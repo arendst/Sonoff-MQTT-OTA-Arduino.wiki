@@ -25,3 +25,4 @@ The following features are available:
 - Support for Electrodragon controlling relay 1 by button 1
 - Support for DHTxx or DS18B20 temperature sensors as used in Sonoff TH10/TH16
 - Telemetry data can be send using optional different prefix from status messages
+- Native Domoticz support

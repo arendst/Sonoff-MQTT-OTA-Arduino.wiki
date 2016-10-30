@@ -3,6 +3,7 @@ The firmware supports a **serial**, **MQTT** and **Web** Man Machine interface. 
 The following command tables are available:
 - Commands recognised by both topic and grouptopic
 - Commands recognised by topic only
+- Additional Domoticz Commands
 - Additional Commands recognised by Sonoff Pow only
 
 
@@ -132,6 +133,9 @@ MqttUnits on | 2.0.5 | Add units to MQTT messages
 MqttUnits off | 2.0.5 | (default) Do not show units to MQTT messages
 MqttUnits 1 | 2.0.5 | Add units to MQTT messages
 MqttUnits 0 | 2.0.5 | (default) Do not show units to MQTT messages
+MessageFormat | 2.0.7 | Show current MQTT message format (0 = Legacy, 1 = JSON)
+MessageFormat 0 | 2.0.7 | (default) Send legacy messages
+MessageFormat 1 | 2.0.7 | Send JSON messages if possible
 
 
 ### Topic only
@@ -150,8 +154,33 @@ Topic 1 | | Reset MQTT topic to ```user_config.h``` value and restart
 Topic \<your-topic\> | | Set MQTT topic  AND button topic and restart
 ButtonTopic | 1.0.10 | Show current MQTT button topic
 ButtonTopic 0 | 1.0.10 | Disable use of MQTT button topic
-ButtonTopic 1 | 1.0.10 | Set MQTT button topic to MQTT topic as defined in ```user_config.h```
+ButtonTopic 1 | 1.0.10 | Set MQTT button topic to Topic
 ButtonTopic \<your-topic\> | 1.0.10 | Set MQTT button topic
+
+
+### Domoticz
+The following Domoticz commands are recognised:
+
+Command | Version | Description
+------- | ------- | -----------
+DomoticzInTopic | 2.0.7 | Show current Domoticz MQTT In Topic
+DomoticzInTopic 1 | 2.0.7 | Reset Domoticz MQTT In Topic to ```user_config.h``` value and restart
+DomoticzInTopic \<your-topic\> | 2.0.7 | Set Domoticz MQTT In Topic and restart
+DomoticzOutTopic | 2.0.7 | Show current Domoticz MQTT Out Topic
+DomoticzOutTopic 1 | 2.0.7 | Reset Domoticz MQTT Out Topic to ```user_config.h``` value and restart
+DomoticzOutTopic \<your-topic\> | 2.0.7 | Set Domoticz MQTT Out Topic and restart
+DomoticzUpdateTimer | 2.0.7 | Show current Domoticz update timer value in seconds
+DomoticzUpdateTimer off | 2.0.7 | (default) Disable sending interrim Domoticz status
+DomoticzUpdateTimer 0 | 2.0.7 | (default) Disable sending interrim Domoticz status
+DomoticzUpdateTimer \<your-secs\> | 2.0.7 | Send status to Domoticz between every 1 and 3600 seconds
+DomoticzIdx | 2.0.7 | Show current Domoticz relay index
+DomoticzIdx off | 2.0.7 | (default) Disable use of Domoticz
+DomoticzIdx 0 | 2.0.7 | (default) Disable use of Domoticz
+DomoticzIdx \<idx\> | 2.0.7 | Set Domoticz relay index
+DomoticzKeyIdx | 2.0.7 | Show current Domoticz key index
+DomoticzKeyIdx off | 2.0.7 | (default) Disable use of key index
+DomoticzKeyIdx 0 | 2.0.7 | (default) Disable use of key index
+DomoticzKeyIdx \<idx\> | 2.0.7 | Set Domoticz key index. To use it you'll need to enable ButtonTopic too
 
 
 ### Sonoff Pow additions
