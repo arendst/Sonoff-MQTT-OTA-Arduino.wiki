@@ -1,5 +1,5 @@
+- For debugging purposes you can use the serial interface with command ```SerialLog 4``` and the Arduino IDE set to 115200 baud and both NL & CR or the web console with command ```WebLog 4```.
 - To aid in finding the IP address of sonoff the network name will be ```<MQTT_TOPIC>-<last 4 decimal chars of MAC address>```. So the default name is ```sonoff-1234```. Another option is MQTT command ```Status 5```.
 - Use the group topic to address several sonoffs with one (restricted) MQTT command.
-- Using the Arduino IDE set to 115200 baud and both NL & CR maximum serial output is enabled by command ```SerialLog 4```.
 - To stop saving parameter changes to Flash or Spiffs use command ```SaveData off```.
 - To stop saving power changes only to Flash or Spiffs use command ```SaveState off```. This will disable the relay from returning to the same state after power on UNLESS you use the MQTT retain flag in which case the MQTT broker will send the last known MQTT state on restart or power on. The command ```ButtonRetain on``` will configure the button to send a MQTT command with Topic and the MQTT retain flag set.
