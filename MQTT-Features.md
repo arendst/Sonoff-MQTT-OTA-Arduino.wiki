@@ -1,4 +1,4 @@
-Sonoff responds to the following MQTT commands:
+Sonoff responds to the following MQTT commands using MQTT Topic for ```cmnd/sonoff/<command>``` and MQTT Message for ```/<parameter/>```:
 
 - the relay can be controlled by ```cmnd/sonoff/power on```, ```cmnd/sonoff/power off``` or ```cmnd/sonoff/power toggle```. The LED will blink twice and sends a MQTT status message like ```stat/sonoff/POWER ON```. The same function can be initiated with ```cmnd/sonoff/light on```.
 - For sonoff dual the second relay can be addressed with command ```cmnd/sonoff/2/power toggle```.
