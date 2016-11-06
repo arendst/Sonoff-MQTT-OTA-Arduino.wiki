@@ -11,7 +11,7 @@ In the Arduino IDE for sonoff select from ```Tools Board Generic ESP8266 Module`
 - Upload Speed: 115200
 - Port: Your COM port connected to sonoff
 
-Update ```user_config.h``` with your specific Wifi and MQTT parameters.
+Update ```user_config.h``` with your specific MODULE (SONOFF, SONOFF_POW or ELECTRO_DRAGON), Wifi and MQTT parameters.
 
 <img alt="Connection diagram" src="https://github.com/arendst/arendst.github.io/blob/master/media/ProgramESP8266.jpg" height="260" /><br/> 
 Verify source and upload once to sonoff using the serial connection as shown in [Peter Scargill's blog](http://tech.scargill.net/itead-slampher-and-sonoff). 
