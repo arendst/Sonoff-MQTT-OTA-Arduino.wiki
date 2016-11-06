@@ -4,7 +4,7 @@ Install the ESP8266 Arduino development environment from [esp8266 Arduino](https
 - Follow the procedure from the ESP8266 Arduino README.md to install the development environment using the Arduino IDE Board Manager
 - Copy the ```sonoff``` directory to your sketchfolder
 
-Download and unzip the [pubsubclient](https://github.com/knolleary/pubsubclient) MQTT library into directory ```portable\sketchbook\libraries``` and rename to pubsubclient. Update default values in file ```pubsubclient\src\PubSubClient.h```  
+Download and unzip the [pubsubclient](https://github.com/knolleary/pubsubclient) MQTT library into directory ```portable\sketchbook\libraries``` and rename to pubsubclient. Update default value in file ```pubsubclient\src\PubSubClient.h```  
 - Change ```MQTT_MAX_PACKET_SIZE``` from 128 to at least 400  
 
 Optionally install php and a local web server (ie apache) for OTA and copy directory ```api``` in webroot.
