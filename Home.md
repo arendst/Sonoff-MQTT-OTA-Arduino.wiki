@@ -9,7 +9,7 @@ Version 2.0 supports the following devices with Serial, Web and MQTT control:
 - [itead Sonoff SV](https://www.itead.cc/sonoff-sv.html)
 - [itead Sonoff Dual controlling both relays](https://www.itead.cc/sonoff-dual.html)
 - [itead Sonoff TH10/TH16 with temperature sensor](https://www.itead.cc/sonoff-th.html)
-- [itead Sonoff Pow (Experimental until tested)](https://www.itead.cc/sonoff-pow.html)
+- [itead Sonoff Pow](https://www.itead.cc/sonoff-pow.html)
 - [itead S20 Smart Socket](https://www.itead.cc/smart-home/smart-socket-eu.html)
 - [Electrodragon IoT Relay Board but relay 1 only](http://www.electrodragon.com/product/wifi-iot-relay-board-based-esp8266/)
 
