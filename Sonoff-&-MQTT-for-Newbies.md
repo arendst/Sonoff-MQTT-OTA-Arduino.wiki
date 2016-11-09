@@ -32,7 +32,7 @@ There are lots of ways to control your devices. One typically uses a laptop/desk
 See the wiki's [Command List](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Commands)
 for the definitive list of operations that you can perform. The first word in the column marked
 `Command` is the text that
-you need to put at the end of a `cmnd` string when you issue a publication command. The 2nd word
+you need to put at the end of a `cmnd` string when you issue a publication message. The 2nd word
 is the contents of the payload. If there is no 2nd word, you
 can simply send an empty payload. For example, the first line on the Commands page reads
 
@@ -88,16 +88,16 @@ You can turn the Sonoff back off again with:
 
     mosquitto_pub -h control_central -t cmnd/my_house_living_room/power -m 0
 
-If you want to found out what state your sonoff is, issue this command to trigger a status response and see below for how to listen:
+If you want to found out what state your sonoff is, issue this command with an empty payload to trigger a status response (see below for how to listen):
 
     mosquitto_pub -h control_central -t cmnd/my_house_living_room/status -n
 
 #### Listening (Subscribing)
 To keep track of your sonoff, just subscribe to messages starting with `stat`, followed by your topic. For example, to pick up status messages from your sonoff, use
 
-    mosquitto_sub -h control_central -t stat/my_house_living_room/stat -v
+    mosquitto_sub -h control_central -t stat/my_house_living_room/STATUS -v
 
-Just add the `-v` if you want the topic _and_ payload.
+The optional `-v` will show you the topic _and_ payload.
 
 These Sonoffs can provide specific information if you wish. To just monitor the relay state, try
 
@@ -118,7 +118,7 @@ or by using a wildcard in the 2nd position
 
 
 ### Python
-Of course you can always call `system()` or `subprocess()` to run the `mosquitto_pub` and mosquitto_sub` command lines as shown above. But if you wish, you can install the paho-mqtt package and communicate with MQTT using Python objects.
+Of course you can always call `system()` or `subprocess()` to run the `mosquitto_pub` and `mosquitto_sub` command lines as shown above. But if you wish, you can install the paho-mqtt package and communicate with MQTT using Python objects.
 
 Let's turn the lights on, wait a few seconds, turn them off, check the status and wait for a time stamp
 
@@ -183,7 +183,7 @@ client.disconnect()
 Ref: [Python MQTT](https://pypi.python.org/pypi/paho-mqtt/1.1)
 
 ### JavaScript
-
+...is anyone interested in writing this section?...
 
 ### Android phone MQTT Dashboard
 The [MQTT Dashboard](http://play.google.com/https://play.google.com/store/apps/details?id=com.thn.iotmqttdashboard)
