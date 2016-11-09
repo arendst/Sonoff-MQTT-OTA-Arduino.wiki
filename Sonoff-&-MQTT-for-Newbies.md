@@ -1,25 +1,26 @@
 # Notes on MQTT for Newbies
 
-
 ## MQTT Message flow 
 
-![mqtt flow](http://alt.pbeirne.com/images/sonoff_cmnd_flow.png)
+Here is a diagram showing the connection phase and the 4 network transactions required to turn a sonoff device on.   
 
-This illustrates the connection phase and the 4 network transactions required to turn a sonoff device on.  
+![mqtt flow](http://alt.pbeirne.com/images/sonoff_cmnd_flow1.png)
 
+In a typical setup, you'll have multiple Sonoff's (or other devices using this project's code) on the left hand side.  
 ![mqtt flow multiple devices](http://alt.pbeirne.com/images/sonoff_cmnd_flow2.png)
-In a typical setup, you'll have multiple Sonoff's (or other devices using this project's code) on the left hand side. 
+
 
 There are lots of ways to control your devices. One typically uses a laptop/desktop to configure and test your Sonoffs. Then a home-automation package to run them day-to-day. And perhaps a smartphone to keep track of what's happening.
 
-## MQTT Control
-
+|Message|Issued by|Intent
+|---|---|---
+|`cmnd`|devices shown on the right hand side|control the Sonoff; set configuration; ask for status|
+|`stat`|the Sonoffs|report back status or configuration message}
+|`tele`|some Sonoffs (like temperature measuring devices)|report unsolicited telemetry info at periodic intervals|
 
 <style type="text/css"> .codehilite {padding: 5px 15px;  background: #e0e0e0; } </style>
 
 ## Programming examples for the Sonoff-MQTT-OTA-Arduino
-
-[TOC]
 
 ### TL;DR
     mosquitto_sub -h mqtt_server_name.com -t stat/my_sonoff/POWER -v    # listen for status
