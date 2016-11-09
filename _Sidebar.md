@@ -10,7 +10,7 @@
 - [**Commands**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Commands)
 
 **Tips**
-- [**Sonoff for Newbies**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Sonoff-&-MQTT-for-Newbies
+- [**Sonoff for Newbies**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Sonoff-&-MQTT-for-Newbies)
 - [**Tips**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Tips)
 - [**Modified Kaku**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Modify-KaKu-to-WKaKu-Power-Socket)
 
