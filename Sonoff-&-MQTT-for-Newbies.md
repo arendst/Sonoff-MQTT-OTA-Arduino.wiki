@@ -5,7 +5,7 @@
 
 Here is a diagram showing the connection phase and the 4 network transactions required to turn a sonoff device on.   
 
-![mqtt flow](http://alt.pbeirne.com/images/sonoff_cmnd_flow1.png)
+![mqtt flow](http://alt.pbeirne.com/images/sonoff_cmnd_flow3.png)
 
 In a typical setup, you'll have multiple Sonoff's (or other devices using this project's code) on the left hand side.  
 ![mqtt flow multiple devices](http://alt.pbeirne.com/images/sonoff_cmnd_flow2.png)
