@@ -1,3 +1,4 @@
+**THIS PAGE IS NOT READY FOR THE PUBLIC YET; pending Theo's approval**
 # Notes on MQTT for Newbies
 
 ## MQTT Message flow 
