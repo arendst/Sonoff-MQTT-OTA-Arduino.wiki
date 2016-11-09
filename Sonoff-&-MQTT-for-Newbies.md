@@ -10,7 +10,7 @@ In a typical setup, you'll have multiple Sonoff's (or other devices using this p
 ![mqtt flow multiple devices](https://github.com/arendst/arendst.github.io/blob/master/media/sonoff_cmnd_flow2.png)
 
 
-There are lots of ways to control your devices. One typically uses a laptop/desktop to configure and test your Sonoffs. Then a home-automation package to run them day-to-day. And perhaps a smartphone to keep track of what's happening.
+There are lots of ways to control your devices. One typically uses a laptop/desktop to configure and test your Sonoffs and perhaps a smartphone to keep track of what's happening. In the long run you might want to integrate your device in a home-automation system like node-RED, openHAB, HomeAssistant, HomeBridge, Domoticz, ...
 
 |Message|Issued by|Intent
 |---|---|---
