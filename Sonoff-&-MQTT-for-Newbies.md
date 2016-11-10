@@ -185,7 +185,7 @@ Ref: [Python MQTT](https://pypi.python.org/pypi/paho-mqtt/1.1)
 ...is anyone interested in writing this section?...
 
 ### Android phone MQTT Dashboard
-The [MQTT Dashboard](http://play.google.com/https://play.google.com/store/apps/details?id=com.thn.iotmqttdashboard)
+The [MQTT Dashboard](https://play.google.com/store/apps/details?id=com.thn.iotmqttdashboard)
 provides the ability to connect and control Sonoff devices directly.
 
 On the first page, enter the details of how your phone should connect to the MQTT broker. On the SUBSCRIBE page, you
