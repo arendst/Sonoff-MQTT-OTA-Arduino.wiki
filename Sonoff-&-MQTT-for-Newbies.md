@@ -4,10 +4,10 @@
 
 Here is a diagram showing the connection phase and the 4 network transactions required to turn a sonoff device on.   
 
-![mqtt flow](http://alt.pbeirne.com/images/sonoff_cmnd_flow4.png)
+![mqtt flow](http://alt.pbeirne.com/images/sonoff_cmnd_flow.jpg)
 
 In a typical setup, you'll have multiple Sonoff's (or other devices using this project's code) on the left hand side.  
-![mqtt flow multiple devices](http://alt.pbeirne.com/images/sonoff_cmnd_flow5.png)
+![mqtt flow multiple devices](http://alt.pbeirne.com/images/sonoff_cmnd_flow2.png)
 
 
 There are lots of ways to control your devices. One typically uses a laptop/desktop to configure and test your Sonoffs and perhaps a smartphone to keep track of what's happening. In the long run you might want to integrate your device in a home-automation system like node-RED, openHAB, HomeAssistant, HomeBridge, Domoticz, ...
