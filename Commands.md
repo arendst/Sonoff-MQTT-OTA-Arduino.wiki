@@ -136,6 +136,10 @@ MqttUnits 0 | 2.0.5 | (default) Do not show units to MQTT messages
 MessageFormat | 2.0.7 | Show current MQTT message format (0 = Legacy, 1 = JSON)
 MessageFormat 0 | 2.0.7 | (default) Send legacy messages
 MessageFormat 1 | 2.0.7 | Send JSON messages if possible
+SwitchMode | 2.0.18 | Show current external switch mode
+SwitchMode 0 | 2.0.18 | (default) Set switch mode to TOGGLE
+SwitchMode 1 | 2.0.18 | Set switch mode to FOLLOW (0 = Off, 1 = On)
+SwitchMode 2 | 2.0.18 | Set switch mode to inverted FOLLOW (0 = On, 1 = Off)
 
 
 ### Topic only
