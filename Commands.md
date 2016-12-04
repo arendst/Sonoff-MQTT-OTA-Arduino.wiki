@@ -10,8 +10,6 @@ The following command tables are available:
 ### Topic and Grouptopic
 The following commands are recognised by both topic and grouptopic:
 
-#### Main commands
-
 Command | Version | Description
 ------- | ------- | -----------
 Power | | Show current power state as On or Off
