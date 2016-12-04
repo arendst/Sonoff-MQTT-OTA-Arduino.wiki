@@ -10,6 +10,7 @@ The following command tables are available:
 ### Topic and Grouptopic
 The following commands are recognised by both topic and grouptopic:
 
+#### Main Commands
 Command | Version | Description
 ------- | ------- | -----------
 Power | | Show current power state as On or Off
@@ -31,6 +32,21 @@ LedState on | 1.0.13 | Show power state on led
 LedState off | 1.0.13 | Do not show power state on led
 LedState 1 | 1.0.13 | Show power state on led
 LedState 0 | 1.0.13 | Do not show power state on led
+Status | | Show abbreviated status information
+Status 0 | 1.0.15 | Show all status information
+Status 1 | | Show more status information
+Status 2 | | Show firmware information
+Status 3 | 1.0.8 | Show syslog information
+Status 4 | 1.0.8 | Show memory information
+Status 5 | 1.0.9 | Show network information
+Status 6 | 1.0.14 | Show MQTT information
+Status 7 | 1.0.20 | Show Real Time Clock information
+Status 8 | 2.0.5 | (Sonoff Pow only) Show Power usage
+Status 9 | 2.0.6 | (Sonoff Pow only) Show Power thresholds
+
+#### Wifi Commands
+Command | Version | Description
+------- | ------- | -----------
 SSId | | Show AP1 current Wifi SSId
 SSId 1 | | Reset AP1 Wifi SSId to ```user_config.h``` value and restart
 SSId \<your-ssid\> | | Set AP1 Wifi SSId and restart
@@ -53,22 +69,21 @@ AP | 2.1.2 | Show current selected Wifi Access Point (AP)
 AP 0 | 2.1.2 | Switch to other Wifi Access Point (AP)
 AP 1 | 2.1.2 | Select Wifi Access Point 1 (AP)
 AP 2 | 2.1.2 | Select Wifi Access Point 2 (AP)
+SmartConfig 1 | | (Deprecated - use wificonfig) Start smart config for 1 minute
+SmartConfig 2 | 1.0.22 | (Deprecated - use wificonfig) Start wifi manager (web server at 192.168.4.1)
+WifiConfig | 1.0.32 | Show current config tool
+WifiConfig 0 | 1.0.32 | Start current config tool
+WifiConfig 0 | 2.1.2 | Disable wifi config but restart (used with alternate AP)
+WifiConfig 1 | 1.0.32 | Start smart config for 1 minute and set as current config tool
+WifiConfig 2 | 1.0.32 | Start wifi manager (web server at 192.168.4.1) and set as current config tool
+WifiConfig 3 | 1.0.32 | Start WPS config for 1 minute and set as current config tool
+
+#### MQTT Commands
 TelePeriod | 1.0.28 | Show current telemetry period in seconds
 TelePeriod off | 1.0.28 | Disable telemetry messages
 TelePeriod 0 | 1.0.28 | Disable telemetry messages
 TelePeriod 1 | 1.0.28 | Reset telemetry period to ```user_config.h``` value
 TelePeriod \<your-secs\> | 1.0.28 | Set telemetry period between 2 and 3600 seconds
-Status | | Show abbreviated status information
-Status 0 | 1.0.15 | Show all status information
-Status 1 | | Show more status information
-Status 2 | | Show firmware information
-Status 3 | 1.0.8 | Show syslog information
-Status 4 | 1.0.8 | Show memory information
-Status 5 | 1.0.9 | Show network information
-Status 6 | 1.0.14 | Show MQTT information
-Status 7 | 1.0.20 | Show Real Time Clock information
-Status 8 | 2.0.5 | (Sonoff Pow only) Show Power usage
-Status 9 | 2.0.6 | (Sonoff Pow only) Show Power thresholds
 SerialLog 0 | 1.0.7 | Disable serial logging
 SerialLog 1 | 1.0.7 | Show only error messages
 SerialLog 2 | 1.0.7 | Show error and info messages
@@ -121,14 +136,6 @@ OtaUrl 1 | | Reset otaurl to ```user_config.h``` value
 OtaUrl \<your-otaurl\> | | Set otaurl
 Upgrade 1 | | Download ota firmware from your web server and restart
 Upload 1 | 1.0.23 | Download ota firmware from your web server and restart
-SmartConfig 1 | | (Deprecated - use wificonfig) Start smart config for 1 minute
-SmartConfig 2 | 1.0.22 | (Deprecated - use wificonfig) Start wifi manager (web server at 192.168.4.1)
-WifiConfig | 1.0.32 | Show current config tool
-WifiConfig 0 | 1.0.32 | Start current config tool
-WifiConfig 0 | 2.1.2 | Disable wifi config and restart (used with alternate AP)
-WifiConfig 1 | 1.0.32 | Start smart config for 1 minute and set as current config tool
-WifiConfig 2 | 1.0.32 | Start wifi manager (web server at 192.168.4.1) and set as current config tool
-WifiConfig 3 | 1.0.32 | Start WPS config for 1 minute and set as current config tool
 SaveData | 1.0.35 | Save parameter changes and show current state as Manual, On or every x seconds
 SaveData on | 1.0.35 | (default) Save parameter changes every second
 SaveData off | 1.0.35 | Save parameter changes only manually
