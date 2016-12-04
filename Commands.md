@@ -79,14 +79,8 @@ WifiConfig 2 | 1.0.32 | Start wifi manager (web server at 192.168.4.1) and set a
 WifiConfig 3 | 1.0.32 | Start WPS config for 1 minute and set as current config tool
 
 #### MQTT Commands
-=======
-SSId | | Show current Wifi SSId
-SSId 1 | | Reset Wifi SSId to ```user_config.h``` value and restart
-SSId \<your-ssid\> | | Set Wifi SSId and restart
-Password | | Show current Wifi password
-Password 1 | | Reset Wifi password to ```user_config.h``` value and restart
-Password \<your-password\> | | Set Wifi password and restart
->>>>>>> parent of 1bb7835... Add second AP
+Command | Version | Description
+------- | ------- | -----------
 TelePeriod | 1.0.28 | Show current telemetry period in seconds
 TelePeriod off | 1.0.28 | Disable telemetry messages
 TelePeriod 0 | 1.0.28 | Disable telemetry messages
