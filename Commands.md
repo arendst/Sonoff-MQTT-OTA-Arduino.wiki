@@ -241,7 +241,7 @@ DomoticzUpdateTimer \<your-secs\> | 2.0.7 | Send status to Domoticz between ever
 ### Optional
 Command | Version | Description
 ------- | ------- | -----------
-I2Cscan | 2.0.20 | (I2C Enable) Scan I2C bus and show device addresses found
+I2Cscan | 2.0.20 | Scan I2C bus and show device addresses found
 SwitchMode | 2.0.18 | Show current external switch mode
 SwitchMode 0 | 2.0.18 | (default) Set switch mode to TOGGLE
 SwitchMode 1 | 2.0.18 | Set switch mode to FOLLOW (0 = Off, 1 = On)
