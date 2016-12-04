@@ -31,12 +31,28 @@ LedState on | 1.0.13 | Show power state on led
 LedState off | 1.0.13 | Do not show power state on led
 LedState 1 | 1.0.13 | Show power state on led
 LedState 0 | 1.0.13 | Do not show power state on led
-SSId | | Show current Wifi SSId
-SSId 1 | | Reset Wifi SSId to ```user_config.h``` value and restart
-SSId \<your-ssid\> | | Set Wifi SSId and restart
-Password | | Show current Wifi password
-Password 1 | | Reset Wifi password to ```user_config.h``` value and restart
-Password \<your-password\> | | Set Wifi password and restart
+SSId | | Show AP1 current Wifi SSId
+SSId 1 | | Reset AP1 Wifi SSId to ```user_config.h``` value and restart
+SSId \<your-ssid\> | | Set AP1 Wifi SSId and restart
+SSId1 | 2.1.2 | Show AP1 current Wifi SSId
+SSId1 1 | 2.1.2 | Reset AP1 Wifi SSId to ```user_config.h``` value and restart
+SSId1 \<your-ssid\> | 2.1.2 | Set AP1 Wifi SSId and restart
+SSId2 | 2.1.2 | Show AP2 current Wifi SSId
+SSId2 1 | 2.1.2 | Reset AP2 Wifi SSId to ```user_config.h``` value and restart
+SSId2 \<your-ssid\> | 2.1.2 | Set AP2 Wifi SSId and restart
+Password | | Show AP1 current Wifi password
+Password 1 | | Reset AP1 Wifi password to ```user_config.h``` value and restart
+Password \<your-password\> | | Set AP1 Wifi password and restart
+Password1 | 2.1.2 | Show AP1 current Wifi password
+Password1 1 | 2.1.2 | Reset AP1 Wifi password to ```user_config.h``` value and restart
+Password1 \<your-password\> | 2.1.2 | Set AP1 Wifi password and restart
+Password2 | 2.1.2 | Show AP2 current Wifi password
+Password2 1 | 2.1.2 | Reset AP2 Wifi password to ```user_config.h``` value and restart
+Password2 \<your-password\> | 2.1.2 | Set AP2 Wifi password and restart
+AP | 2.1.2 | Show current selected Wifi Access Point (AP)
+AP 0 | 2.1.2 | Switch to other Wifi Access Point (AP)
+AP 1 | 2.1.2 | Select Wifi Access Point 1 (AP)
+AP 2 | 2.1.2 | Select Wifi Access Point 2 (AP)
 TelePeriod | 1.0.28 | Show current telemetry period in seconds
 TelePeriod off | 1.0.28 | Disable telemetry messages
 TelePeriod 0 | 1.0.28 | Disable telemetry messages
@@ -109,6 +125,7 @@ SmartConfig 1 | | (Deprecated - use wificonfig) Start smart config for 1 minute
 SmartConfig 2 | 1.0.22 | (Deprecated - use wificonfig) Start wifi manager (web server at 192.168.4.1)
 WifiConfig | 1.0.32 | Show current config tool
 WifiConfig 0 | 1.0.32 | Start current config tool
+WifiConfig 0 | 2.1.2 | Disable wifi config and restart (used with alternate AP)
 WifiConfig 1 | 1.0.32 | Start smart config for 1 minute and set as current config tool
 WifiConfig 2 | 1.0.32 | Start wifi manager (web server at 192.168.4.1) and set as current config tool
 WifiConfig 3 | 1.0.32 | Start WPS config for 1 minute and set as current config tool
