@@ -1,16 +1,18 @@
 The firmware supports a **serial**, **MQTT** and **Web** Man Machine interface. The serial interface is set to 115200 bps except for Sonoff Dual where it is set to 19200 bps. The MQTT commands are constructed from MQTT Topic for ```cmnd/sonoff/<command>``` and MQTT Message for ```<parameter>``` and are NOT case sensitive. 
-From version 2.0.0 commands are allowed like ```cmnd/sonoff/1/<command>``` to address a specific relay where applicable.
+
+Starting with version 2.0.0 commands are allowed like ```cmnd/sonoff/1/<command>``` to address a specific relay where applicable.
 
 The following command tables are available:
-- Main Commands
-- Management Commands
-- Wifi Commands
-- MQTT Commands
-- Logging Commands
-- Additional Commands recognised by Sonoff Pow only
-- Additional Domoticz Commands
+- Main
+- Management
+- Wifi
+- MQTT
+- Logging
+- Sonoff Pow only
+- Domoticz
+- Optional
 
-### Main commands
+### Main
 Command | Version | Description
 ------- | ------- | -----------
 LedState | 1.0.13 | Show current led state as On or Off
@@ -33,7 +35,7 @@ Power 1 | | Turn power On
 Power 0 | | Turn power Off
 Power 2 | | Toggle power
 
-### Management Commands
+### Management
 Command | Version | Description
 ------- | ------- | -----------
 OtaUrl | | Show current otaurl
@@ -65,17 +67,13 @@ Status 6 | 1.0.14 | Show MQTT information
 Status 7 | 1.0.20 | Show Real Time Clock information
 Status 8 | 2.0.5 | (Sonoff Pow only) Show Power usage
 Status 9 | 2.0.6 | (Sonoff Pow only) Show Power thresholds
-SwitchMode | 2.0.18 | Show current external switch mode
-SwitchMode 0 | 2.0.18 | (default) Set switch mode to TOGGLE
-SwitchMode 1 | 2.0.18 | Set switch mode to FOLLOW (0 = Off, 1 = On)
-SwitchMode 2 | 2.0.18 | Set switch mode to inverted FOLLOW (0 = On, 1 = Off)
 Timezone | | Show current timezone
 Timezone -12 .. 12 | | Set timezone
 Timezone 99 | 1.0.20 | Use Daylight Saving parameters from ```user_config.h```
 Upgrade 1 | | Download ota firmware from your web server and restart
 Upload 1 | 1.0.23 | Download ota firmware from your web server and restart
 
-### Wifi Commands
+### Wifi
 Command | Version | Description
 ------- | ------- | -----------
 AP | 2.1.2 | Show current selected Wifi Access Point (AP)
@@ -116,7 +114,7 @@ WifiConfig 1 | 1.0.32 | Start smart config for 1 minute and set as current confi
 WifiConfig 2 | 1.0.32 | Start wifi manager (web server at 192.168.4.1) and set as current config tool
 WifiConfig 3 | 1.0.32 | Start WPS config for 1 minute and set as current config tool
 
-### MQTT Commands
+### MQTT
 Command | Version | Description
 ------- | ------- | -----------
 ButtonRetain | 2.0.3 | Show current button MQTT retain flag state
@@ -163,7 +161,7 @@ Topic | | Show current MQTT topic
 Topic 1 | | Reset MQTT topic to ```user_config.h``` value and restart
 Topic \<your-topic\> | | Set MQTT topic  AND button topic and restart
 
-### Logging Commands
+### Logging
 Command | Version | Description
 ------- | ------- | -----------
 LogHost | 1.0.7 | Show current syslog host
@@ -239,3 +237,12 @@ DomoticzUpdateTimer | 2.0.7 | Show current Domoticz update timer value in second
 DomoticzUpdateTimer off | 2.0.7 | (default) Disable sending interrim Domoticz status
 DomoticzUpdateTimer 0 | 2.0.7 | (default) Disable sending interrim Domoticz status
 DomoticzUpdateTimer \<your-secs\> | 2.0.7 | Send status to Domoticz between every 1 and 3600 seconds
+
+### Optional
+Command | Version | Description
+------- | ------- | -----------
+I2Cscan | 2.0.20 | (I2C Enable) Scan I2C bus and show device addresses found
+SwitchMode | 2.0.18 | Show current external switch mode
+SwitchMode 0 | 2.0.18 | (default) Set switch mode to TOGGLE
+SwitchMode 1 | 2.0.18 | Set switch mode to FOLLOW (0 = Off, 1 = On)
+SwitchMode 2 | 2.0.18 | Set switch mode to inverted FOLLOW (0 = On, 1 = Off)
