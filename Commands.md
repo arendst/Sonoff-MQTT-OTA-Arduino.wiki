@@ -32,7 +32,6 @@ LedState on | 1.0.13 | Show power state on led
 LedState off | 1.0.13 | Do not show power state on led
 LedState 1 | 1.0.13 | Show power state on led
 LedState 0 | 1.0.13 | Do not show power state on led
-<<<<<<< HEAD
 Status | | Show abbreviated status information
 Status 0 | 1.0.15 | Show all status information
 Status 1 | | Show more status information
@@ -145,16 +144,6 @@ OtaUrl 1 | | Reset otaurl to ```user_config.h``` value
 OtaUrl \<your-otaurl\> | | Set otaurl
 Upgrade 1 | | Download ota firmware from your web server and restart
 Upload 1 | 1.0.23 | Download ota firmware from your web server and restart
-<<<<<<< HEAD
-=======
-SmartConfig 1 | | (Deprecated - use wificonfig) Start smart config for 1 minute
-SmartConfig 2 | 1.0.22 | (Deprecated - use wificonfig) Start wifi manager (web server at 192.168.4.1)
-WifiConfig | 1.0.32 | Show current config tool
-WifiConfig 0 | 1.0.32 | Start current config tool
-WifiConfig 1 | 1.0.32 | Start smart config for 1 minute and set as current config tool
-WifiConfig 2 | 1.0.32 | Start wifi manager (web server at 192.168.4.1) and set as current config tool
-WifiConfig 3 | 1.0.32 | Start WPS config for 1 minute and set as current config tool
->>>>>>> parent of 1bb7835... Add second AP
 SaveData | 1.0.35 | Save parameter changes and show current state as Manual, On or every x seconds
 SaveData on | 1.0.35 | (default) Save parameter changes every second
 SaveData off | 1.0.35 | Save parameter changes only manually
