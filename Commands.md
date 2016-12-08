@@ -1,6 +1,8 @@
 The firmware supports a **serial**, **MQTT** and **Web** Man Machine interface. The serial interface is set to 115200 bps except for Sonoff Dual where it is set to 19200 bps. The MQTT commands are constructed from MQTT Topic for ```cmnd/sonoff/<command>``` and MQTT Message for ```<parameter>``` and are NOT case sensitive. 
 
-Starting with version 2.0.0 commands are allowed like ```cmnd/sonoff/1/<command>``` to address a specific relay where applicable.
+Starting with version 2.0.0 UNTIL version 3.0.0 commands are allowed like ```cmnd/sonoff/1/<command>``` to address a specific relay where applicable.
+
+Starting with version 3.0.0 commands are allowed like ```cmnd/sonoff/<command><relay>``` to address a specific relay where applicable.
 
 The following command tables are available:
 - Main
@@ -27,6 +29,23 @@ Light toggle | | Toggle power
 Light 1 | | Turn power On
 Light 0 | | Turn power Off
 Light 2 | | Toggle power
+Light1 | 3.0.0 | (Dual/Dragon) Show current power state of relay1
+Light1 on | 3.0.0 | (Dual/Dragon) Turn relay1 power On
+Light1 off | 3.0.0 | (Dual/Dragon) Turn relay1 power Off
+Light1 toggle | 3.0.0 | (Dual/Dragon) Toggle relay1 power
+Light1 1 | 3.0.0 | (Dual/Dragon) Turn relay1 power On
+Light1 0 | 3.0.0 | (Dual/Dragon) Turn relay1 power Off
+Light1 2 | 3.0.0 | (Dual/Dragon) Toggle relay1 power
+Light2 | 3.0.0 | (Dual/Dragon) Show current power state of relay2
+Light2 on | 3.0.0 | (Dual/Dragon) Turn relay2 power On
+Light2 off | 3.0.0 | (Dual/Dragon) Turn relay2 power Off
+Light2 toggle | 3.0.0 | (Dual/Dragon) Toggle relay2 power
+Light2 1 | 3.0.0 | (Dual/Dragon) Turn relay2 power On
+Light2 0 | 3.0.0 | (Dual/Dragon) Turn relay2 power Off
+Light2 2 | 3.0.0 | (Dual/Dragon) Toggle relay2 power
+MessageFormat | 2.0.7 | Show current MQTT message format (0 = Legacy, 1 = JSON)
+MessageFormat 0 | 2.0.7 | (default) Send legacy messages
+MessageFormat 1 | 2.0.7 | Send JSON messages and Legacy power state message
 Power | | Show current power state as On or Off
 Power on | | Turn power On
 Power off | | Turn power Off
@@ -34,6 +53,25 @@ Power toggle | | Toggle power
 Power 1 | | Turn power On
 Power 0 | | Turn power Off
 Power 2 | | Toggle power
+Power1 | 3.0.0 | (Dual/Dragon) Show current power state of relay1
+Power1 on | 3.0.0 | (Dual/Dragon) Turn relay1 power On
+Power1 off | 3.0.0 | (Dual/Dragon) Turn relay1 power Off
+Power1 toggle | 3.0.0 | (Dual/Dragon) Toggle relay1 power
+Power1 1 | 3.0.0 | (Dual/Dragon) Turn relay1 power On
+Power1 0 | 3.0.0 | (Dual/Dragon) Turn relay1 power Off
+Power1 2 | 3.0.0 | (Dual/Dragon) Toggle relay1 power
+Power2 | 3.0.0 | (Dual/Dragon) Show current power state of relay2
+Power2 on | 3.0.0 | (Dual/Dragon) Turn relay2 power On
+Power2 off | 3.0.0 | (Dual/Dragon) Turn relay2 power Off
+Power2 toggle | 3.0.0 | (Dual/Dragon) Toggle relay2 power
+Power2 1 | 3.0.0 | (Dual/Dragon) Turn relay2 power On
+Power2 0 | 3.0.0 | (Dual/Dragon) Turn relay2 power Off
+Power2 2 | 3.0.0 | (Dual/Dragon) Toggle relay2 power
+PowerRetain | 3.0.0 | Show current MQTT power retain state
+PowerRetain on | 3.0.0 | Enable MQTT power retain on status update
+PowerRetain off | 3.0.0 | (default) Disable MQTT power retain on status update
+PowerRetain 1 | 3.0.0 | Enable MQTT power retain on status update
+PowerRetain 0 | 3.0.0 | (default) Disable MQTT power retain on status update
 
 ### Management
 Command | Version | Description
@@ -152,6 +190,11 @@ MqttUnits on | 2.0.5 | Add units to MQTT messages
 MqttUnits off | 2.0.5 | (default) Do not show units to MQTT messages
 MqttUnits 1 | 2.0.5 | Add units to MQTT messages
 MqttUnits 0 | 2.0.5 | (default) Do not show units to MQTT messages
+PowerRetain | 3.0.0 | Show current MQTT power retain state
+PowerRetain on | 3.0.0 | Enable MQTT power retain on status update
+PowerRetain off | 3.0.0 | (default) Disable MQTT power retain on status update
+PowerRetain 1 | 3.0.0 | Enable MQTT power retain on status update
+PowerRetain 0 | 3.0.0 | (default) Disable MQTT power retain on status update
 TelePeriod | 1.0.28 | Show current telemetry period in seconds
 TelePeriod off | 1.0.28 | Disable telemetry messages
 TelePeriod 0 | 1.0.28 | Disable telemetry messages
