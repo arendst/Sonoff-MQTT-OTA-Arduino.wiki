@@ -1,13 +1,23 @@
 Sonoff responds to the following MQTT commands using MQTT Topic for ```cmnd/sonoff/<command>``` and MQTT Message for ```<parameter>```:
 
-- the relay can be controlled by ```cmnd/sonoff/power on```, ```cmnd/sonoff/power off``` or ```cmnd/sonoff/power toggle```. The LED will blink twice and sends a MQTT status message like ```stat/sonoff/POWER ON```. The same function can be initiated with ```cmnd/sonoff/light on```.
-- For sonoff dual the second relay can be addressed with command ```cmnd/sonoff/2/power toggle```.
+- the relay can be controlled with ```cmnd/sonoff/power on```, ```cmnd/sonoff/power off``` or ```cmnd/sonoff/power toggle```. The LED will blink twice and sends a MQTT status message like ```stat/sonoff/POWER ON```. The same function can be initiated with ```cmnd/sonoff/light on```.
+
+- starting with version 3.0.0 the power state message can be provided with the retain flag with command ```cmnd/sonoff/PowerRetain on```.
+
+- starting with version 3.0.0 for sonoff dual the relays need to be addressed with commands ```cmnd/sonoff/power1 toggle``` and ```cmnd/sonoff/power2 toggle```. From version 2.0.0 until version 3.0.0 the relays could be addressed with commands ```cmnd/sonoff/1/power toggle``` and ```cmnd/sonoff/2/power toggle```.
+
 - the MQTT topic can be changed with ```cmnd/sonoff/topic sonoff1``` which reboots sonoff and makes it available for MQTT commands like ```cmnd/sonoff1/power on```.
+
 - the OTA firmware location can be made known to sonoff by ```cmnd/sonoff/otaurl http://domus1:80/api/sonoff/user1.bin``` where domus1 is your webserver hosting the firmware. Reset to default with ```cmnd/sonoff/otaurl 1```.
+
 - upgrade OTA firmware by ```cmnd/sonoff/upgrade 1```.
+
 - show status information by ```cmnd/sonoff/status 1```.
+
 - The button can send a MQTT message to the broker that in turn will switch the relay. To configure this you need to perform ```cmnd/sonoff/ButtonTopic sonoff``` where sonoff equals to Topic. The message can also be provided with the retain flag by ```cmnd/sonoff/ButtonRetain on```.
+
 - Sonoff Pow status can be retreived with command ```cmnd/sonoff/status 8``` or periodically every 5 minutes using ```cmnd/sonoff/TelePeriod 300```. If units are wanted execute command ```cmnd/sonoff/MqttUnits on```.
+
 - When a Sonoff Pow threshold like PowerLow has been met a message ```tele/sonoff/POWER_LOW ON``` will be send. When the error is corrected a message ```tele/sonoff/POWER_LOW OFF``` will be send.
 
 Most MQTT commands will result in a status feedback like ```stat/sonoff/POWER ON```.
