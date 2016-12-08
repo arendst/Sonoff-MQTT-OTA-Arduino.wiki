@@ -4,7 +4,8 @@ Sonoff responds to the following MQTT commands using MQTT Topic for ```cmnd/sono
 
 - starting with version 3.0.0 the power state message can be provided with the retain flag with command ```cmnd/sonoff/PowerRetain on```.
 
-- starting with version 3.0.0 for sonoff dual the relays need to be addressed with commands ```cmnd/sonoff/power1 toggle``` and ```cmnd/sonoff/power2 toggle```. From version 2.0.0 until version 3.0.0 the relays could be addressed with commands ```cmnd/sonoff/1/power toggle``` and ```cmnd/sonoff/2/power toggle```.
+- starting with version 3.0.0 for sonoff dual the relays need to be addressed with commands ```cmnd/sonoff/power1 toggle``` and ```cmnd/sonoff/power2 toggle```.
+From version 2.0.0 until version 3.0.0 the relays could be addressed with commands ```cmnd/sonoff/1/power toggle``` and ```cmnd/sonoff/2/power toggle```.
 
 - the MQTT topic can be changed with ```cmnd/sonoff/topic sonoff1``` which reboots sonoff and makes it available for MQTT commands like ```cmnd/sonoff1/power on```.
 
