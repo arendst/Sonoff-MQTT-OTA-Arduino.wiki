@@ -9,9 +9,7 @@ All MQTT status messages will be send using the configurable TOPIC which should 
 
 Having two sonoffs with the same topic allowed for MQTT commands to be send once to make them act in sono. That inspired me to add a third topic to subscribe to which I call GROUPTOPIC. Sonoffs with the same GROUPTOPIC will react to the same MQTT command. I use it to update firmware to all my sonoffs usings seperate groups for plain sonoff, pow sonoffs and th sonoffs.
 
-So to come back to the initial question raised by Guglielmino I would suggest to change your default TOPIC to unique ones allowing you to recognize where the status information is coming from.
-
-BTW this can be done online using the fallback topic and is only needed once. There is no need to change user_config.h all the time as many users seem to think they have to do with any new release. All changes are stored in flash and I make a lot of effort to keep these changes available between versions.
+BTW changing TOPIC can be done online using the fallback topic and is only needed once. There is no need to change user_config.h all the time as many users seem to think they have to do with any new release. All changes are stored in flash and I make a lot of effort to keep these changes available between versions.
 
 ### For Flash afficionados
 - To stop saving parameter changes to Flash or Spiffs use command ```SaveData off```.
