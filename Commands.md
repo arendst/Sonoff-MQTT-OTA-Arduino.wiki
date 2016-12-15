@@ -17,11 +17,17 @@ The following command tables are available:
 ### Main
 Command | Version | Description
 ------- | ------- | -----------
-LedState | 1.0.13 | Show current led state as On or Off
+LedState | 1.0.13 | Show current led state as 0 to 7
+LedState off | 3.0.5 | Disable use of LED as much as possible
 LedState on | 1.0.13 | Show power state on led
-LedState off | 1.0.13 | Do not show power state on led
+LedState 0 | 3.0.5 | Disable use of LED as much as possible
 LedState 1 | 1.0.13 | Show power state on led
-LedState 0 | 1.0.13 | Do not show power state on led
+LedState 2 | 3.0.5 | Show MQTT subscriptions as a led blink
+LedState 3 | 3.0.5 | Show power state and MQTT subscriptions as a led blink
+LedState 4 | 3.0.5 | Show MQTT publications as a led blink
+LedState 5 | 3.0.5 | Show power state and MQTT publications as a led blink
+LedState 6 | 3.0.5 | Show all MQTT messages as a led blink
+LedState 7 | 3.0.5 | Show power state and MQTT messages as a led blink
 Light | | Show current power state as On or Off
 Light on | | Turn power On
 Light off | | Turn power Off
