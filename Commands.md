@@ -157,6 +157,7 @@ WifiConfig 0 | 2.1.2 | Disable wifi config but restart (used with alternate AP)
 WifiConfig 1 | 1.0.32 | Start smart config for 1 minute and set as current config tool
 WifiConfig 2 | 1.0.32 | Start wifi manager (web server at 192.168.4.1) and set as current config tool
 WifiConfig 3 | 1.0.32 | Start WPS config for 1 minute and set as current config tool
+WifiConfig 4 | 3.0.5 | Disable wifi config but retry other AP without restart
 
 ### MQTT
 Command | Version | Description
