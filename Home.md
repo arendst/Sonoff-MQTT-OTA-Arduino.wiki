@@ -16,7 +16,7 @@ Version 2.0 and up support the following devices with Serial, Web and MQTT contr
 - [Electrodragon IoT Relay Board](http://www.electrodragon.com/product/wifi-iot-relay-board-based-esp8266/)
 
 ## Planned Supported devices
-- [iTead Sonoff 4CH}(https://www.itead.cc/smart-home/sonoff-4ch.html)
+- [iTead Sonoff 4CH](https://www.itead.cc/smart-home/sonoff-4ch.html)
 - [iTead Motor Clockwise/Anticlockwise](https://www.itead.cc/smart-home/motor-reversing-wifi-wireless-switch.html)
 
 ## Features
