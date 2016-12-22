@@ -21,14 +21,13 @@ Version 2.0 and up support the following devices with Serial, Web and MQTT contr
 
 ## Features
 The following features are available:
-- Multiple devices can be addressed by ```grouptopic```
+- Multiple devices can be addressed by MQTT ```GroupTopic```
 - Firmware upload by OTA or via web page upload
 - Expanded Status messages
 - UDP syslog messages can be filtered on program name starting with ```ESP-```
-- The button can send a different MQTT message defined with ```buttontopic```
+- The button can send a different MQTT message defined with ```ButtonTopic```
 - Initial Wifi setup by user_config.h, Serial, Smartconfig, Wifi manager or WPS config
 - A web server provides control of Sonoff and contains a firmware upload facility
-- Support for Electrodragon controlling relay 1 by button 1
 - Support for DHTxx or DS18B20 temperature sensors as used in Sonoff TH10/TH16
 - Telemetry data can be send using optional different prefix from status messages
 - Native Domoticz MQTT support
