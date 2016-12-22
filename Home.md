@@ -1,17 +1,22 @@
 <img alt="Sonoff" src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff.jpg" height="200" align="right" /> 
 ## Sonoff-MQTT-OTA-Arduino
-Provide ESP8266 based Sonoff, Sonoff Dual, Sonoff TH10/TH16 and ElectroDragon IoT Relay with Serial, Web and MQTT control allowing 'Over the Air' or OTA firmware updates using Arduino IDE.
+Provide ESP8266 based Sonoff by [iTead Studio](https://www.itead.cc/) and ElectroDragon IoT Relay with Serial, Web and MQTT control allowing 'Over the Air' or OTA firmware updates using Arduino IDE.
 
 ## Supported hardware devices
-Version 2.0 supports the following devices with Serial, Web and MQTT control:
+Version 2.0 and up support the following devices with Serial, Web and MQTT control:
 <img alt="Sonoff" src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff_th.jpg" height="320" align="right" /> 
-- [itead Sonoff](https://www.itead.cc/sonoff-wifi-wireless-switch.html)
-- [itead Sonoff SV](https://www.itead.cc/sonoff-sv.html)
-- [itead Sonoff Dual controlling both relays](https://www.itead.cc/sonoff-dual.html)
-- [itead Sonoff TH10/TH16 with temperature sensor](https://www.itead.cc/sonoff-th.html)
-- [itead Sonoff Pow](https://www.itead.cc/sonoff-pow.html)
-- [itead S20 Smart Socket](https://www.itead.cc/smart-home/smart-socket-eu.html)
+- [iTead Sonoff Basic](http://sonoff.itead.cc/en/products/sonoff/sonoff-basic)
+- [iTead Sonoff RF](http://sonoff.itead.cc/en/products/sonoff/sonoff-rf)
+- [iTead Sonoff SV](https://www.itead.cc/sonoff-sv.html)
+- [iTead Sonoff Dual controlling both relays](http://sonoff.itead.cc/en/products/sonoff/sonoff-dual)
+- [iTead Sonoff TH10/TH16 with temperature sensor](http://sonoff.itead.cc/en/products/sonoff/sonoff-th)
+- [iTead Sonoff Pow](http://sonoff.itead.cc/en/products/sonoff/sonoff-pow)
+- [iTead Sonoff Touch](http://sonoff.itead.cc/en/products/residential/sonoff-touch)
+- [iTead S20 Smart Socket](http://sonoff.itead.cc/en/products/residential/s20-socket)
 - [Electrodragon IoT Relay Board](http://www.electrodragon.com/product/wifi-iot-relay-board-based-esp8266/)
+
+## Optional Supported Hardware devices
+- [iTead Motor Clockwise/Anticlockwise](https://www.itead.cc/smart-home/motor-reversing-wifi-wireless-switch.html)
 
 ## Features
 The following features are available:
