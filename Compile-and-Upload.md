@@ -49,8 +49,10 @@ As the Sonoff Touch is based on the ESP8285 using Flash Mode DOUT you will have 
 
 Programming the Sonoff touch is as easy as the Sonoff Basic.
 
+Remove the top PCA containing the ESP8285 from the assembly as shown in the pictures on the right.
+
 <img alt="Sonoff Touch US" src="https://github.com/arendst/arendst.github.io/blob/master/media/touchus.jpg" width="230" align="right" /> 
-See the pictures on the right for both the EU version and the US version showing how to connect your FTDI cable (Gnd, TxD, RxD and 3.3V) and what pin as GPIO00 needs to be connected to Ground to put the Sonoff Touch in programming mode.
+The pictures show for both the EU version (top) and the US version (bottom) how to connect your FTDI cable (Gnd, TxD, RxD and 3.3V). GPIO00 pin needs to be connected to Ground to put the Sonoff Touch in programming mode.
 
 Remember that during programming the Sonoff Touch is **NOT** connected to mains.
 
