@@ -59,20 +59,38 @@ Power toggle | | Toggle power
 Power 1 | | Turn power On
 Power 0 | | Turn power Off
 Power 2 | | Toggle power
-Power1 | 3.0.0 | (Dual/Dragon) Show current power state of relay1
-Power1 on | 3.0.0 | (Dual/Dragon) Turn relay1 power On
-Power1 off | 3.0.0 | (Dual/Dragon) Turn relay1 power Off
-Power1 toggle | 3.0.0 | (Dual/Dragon) Toggle relay1 power
-Power1 1 | 3.0.0 | (Dual/Dragon) Turn relay1 power On
-Power1 0 | 3.0.0 | (Dual/Dragon) Turn relay1 power Off
-Power1 2 | 3.0.0 | (Dual/Dragon) Toggle relay1 power
-Power2 | 3.0.0 | (Dual/Dragon) Show current power state of relay2
-Power2 on | 3.0.0 | (Dual/Dragon) Turn relay2 power On
-Power2 off | 3.0.0 | (Dual/Dragon) Turn relay2 power Off
-Power2 toggle | 3.0.0 | (Dual/Dragon) Toggle relay2 power
-Power2 1 | 3.0.0 | (Dual/Dragon) Turn relay2 power On
-Power2 0 | 3.0.0 | (Dual/Dragon) Turn relay2 power Off
-Power2 2 | 3.0.0 | (Dual/Dragon) Toggle relay2 power
+Power1 | 3.0.0 | (Dual/Dragon/4CH) Show current power state of relay1
+Power1 on | 3.0.0 | (Dual/Dragon/4CH) Turn relay1 power On
+Power1 off | 3.0.0 | (Dual/Dragon/4CH) Turn relay1 power Off
+Power1 toggle | 3.0.0 | (Dual/Dragon/4CH) Toggle relay1 power
+Power1 1 | 3.0.0 | (Dual/Dragon/4CH) Turn relay1 power On
+Power1 0 | 3.0.0 | (Dual/Dragon/4CH) Turn relay1 power Off
+Power1 2 | 3.0.0 | (Dual/Dragon/4CH) Toggle relay1 power
+Power2 | 3.0.0 | (Dual/Dragon/4CH) Show current power state of relay2
+Power2 on | 3.0.0 | (Dual/Dragon/4CH) Turn relay2 power On
+Power2 off | 3.0.0 | (Dual/Dragon/4CH) Turn relay2 power Off
+Power2 toggle | 3.0.0 | (Dual/Dragon/4CH) Toggle relay2 power
+Power2 1 | 3.0.0 | (Dual/Dragon/4CH) Turn relay2 power On
+Power2 0 | 3.0.0 | (Dual/Dragon/4CH) Turn relay2 power Off
+Power2 2 | 3.0.0 | (Dual/Dragon/4CH) Toggle relay2 power
+Power3 | 3.1.1 | (4CH) Show current power state of relay3
+Power3 on | 3.1.1 | (4CH) Turn relay3 power On
+Power3 off | 3.1.1 | (4CH) Turn relay3 power Off
+Power3 toggle | 3.1.1 | (4CH) Toggle relay3 power
+Power3 1 | 3.1.1 | (4CH) Turn relay3 power On
+Power3 0 | 3.1.1 | (4CH) Turn relay3 power Off
+Power3 2 | 3.1.1 | (4CH) Toggle relay3 power
+Power4 | 3.1.1 | (4CH) Show current power state of relay4
+Power4 on | 3.1.1 | (4CH) Turn relay4 power On
+Power4 off | 3.1.1 | (4CH) Turn relay4 power Off
+Power4 toggle | 3.1.1 | (4CH) Toggle relay4 power
+Power4 1 | 3.1.1 | (4CH) Turn relay4 power On
+Power4 0 | 3.1.1 | (4CH) Turn relay4 power Off
+Power4 2 | 3.1.1 | (4CH) Toggle relay4 power
+PowerOnState | 3.1.1 | Show current relay power on state
+PowerOnState 0 | 3.1.1 | Keep relay(s) off after power on
+PowerOnState 1 | 3.1.1 | Turn relay(s) on after power on
+PowerOnState 2 | 3.1.1 | (default) Turn relay(s) on as last saved
 PowerRetain | 3.0.0 | Show current MQTT power retain state
 PowerRetain on | 3.0.0 | Enable MQTT power retain on status update
 PowerRetain off | 3.0.0 | (default) Disable MQTT power retain on status update
@@ -273,17 +291,41 @@ VoltageLow \<voltage\> | 2.0.6 | Set voltage low threshold value
 ### Domoticz
 Command | Version | Description
 ------- | ------- | -----------
-DomoticzIdx | 2.0.7 | Show current Domoticz relay index
+DomoticzIdx | 2.0.7 | Show current Domoticz relay1 index
 DomoticzIdx off | 2.0.7 | (default) Disable use of Domoticz
 DomoticzIdx 0 | 2.0.7 | (default) Disable use of Domoticz
-DomoticzIdx \<idx\> | 2.0.7 | Set Domoticz relay index
+DomoticzIdx \<idx\> | 2.0.7 | Set Domoticz relay1 index
+DomoticzIdx1 | 3.1.1 | Show current Domoticz relay1 index
+DomoticzIdx1 off | 3.1.1 | (default) Disable use of Domoticz
+DomoticzIdx1 0 | 3.1.1 | (default) Disable use of Domoticz
+DomoticzIdx1 \<idx\> | 3.1.1 | Set Domoticz relay1 index
+DomoticzIdx2 | 3.1.1 | Show current Domoticz relay2 index
+DomoticzIdx2 0 | 3.1.1 | (default) Disable Domoticz relay2 index
+DomoticzIdx2 \<idx\> | 3.1.1 | Set Domoticz relay2 index
+DomoticzIdx3 | 3.1.1 | Show current Domoticz relay3 index
+DomoticzIdx3 0 | 3.1.1 | (default) Disable Domoticz relay3 index
+DomoticzIdx3 \<idx\> | 3.1.1 | Set Domoticz relay3 index
+DomoticzIdx4 | 3.1.1 | Show current Domoticz relay4 index
+DomoticzIdx4 0 | 3.1.1 | (default) Disable Domoticz relay4 index
+DomoticzIdx4 \<idx\> | 3.1.1 | Set Domoticz relay4 index
 DomoticzInTopic | 2.0.7 | Show current Domoticz MQTT In Topic
 DomoticzInTopic 1 | 2.0.7 | Reset Domoticz MQTT In Topic to ```user_config.h``` value and restart
 DomoticzInTopic \<your-topic\> | 2.0.7 | Set Domoticz MQTT In Topic and restart
-DomoticzKeyIdx | 2.0.7 | Show current Domoticz key index
-DomoticzKeyIdx off | 2.0.7 | (default) Disable use of key index
-DomoticzKeyIdx 0 | 2.0.7 | (default) Disable use of key index
-DomoticzKeyIdx \<idx\> | 2.0.7 | Set Domoticz key index. To use it you'll need to enable ButtonTopic too
+DomoticzKeyIdx | 2.0.7 | Show current Domoticz key1 index
+DomoticzKeyIdx 0 | 2.0.7 | (default) Disable use of key1 index
+DomoticzKeyIdx \<idx\> | 2.0.7 | Set Domoticz key1 index. To use it you'll need to enable ButtonTopic too
+DomoticzKeyIdx1 | 3.1.1 | Show current Domoticz key1 index
+DomoticzKeyIdx1 0 | 3.1.1 | (default) Disable use of key1 index
+DomoticzKeyIdx1 \<idx\> | 3.1.1 | Set Domoticz key1 index. To use it you'll need to enable ButtonTopic too
+DomoticzKeyIdx2 | 3.1.1 | Show current Domoticz key2 index
+DomoticzKeyIdx2 0 | 3.1.1 | (default) Disable use of key2 index
+DomoticzKeyIdx2 \<idx\> | 3.1.1 | Set Domoticz key2 index. To use it you'll need to enable ButtonTopic too
+DomoticzKeyIdx3 | 3.1.1 | Show current Domoticz key3 index
+DomoticzKeyIdx3 0 | 3.1.1 | (default) Disable use of key3 index
+DomoticzKeyIdx3 \<idx\> | 3.1.1 | Set Domoticz key3 index. To use it you'll need to enable ButtonTopic too
+DomoticzKeyIdx4 | 3.1.1 | Show current Domoticz key4 index
+DomoticzKeyIdx4 0 | 3.1.1 | (default) Disable use of key4 index
+DomoticzKeyIdx4 \<idx\> | 3.1.1 | Set Domoticz key4 index. To use it you'll need to enable ButtonTopic too
 DomoticzOutTopic | 2.0.7 | Show current Domoticz MQTT Out Topic
 DomoticzOutTopic 1 | 2.0.7 | Reset Domoticz MQTT Out Topic to ```user_config.h``` value and restart
 DomoticzOutTopic \<your-topic\> | 2.0.7 | Set Domoticz MQTT Out Topic and restart
