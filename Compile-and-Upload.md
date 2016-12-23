@@ -52,6 +52,8 @@ Programming the Sonoff touch is as easy as the Sonoff Basic.
 <img alt="Sonoff Touch US" src="https://github.com/arendst/arendst.github.io/blob/master/media/touchus.jpg" width="230" align="right" /> 
 See the pictures on the right for both the EU version and the US version showing how to connect your FTDI cable (Gnd, TxD, RxD and 3.3V) and what pin as GPIO00 needs to be connected to Ground to put the Sonoff Touch in programming mode.
 
+Remember that during programming the Sonoff Touch is **NOT** connected to mains.
+
 ### Upload image
 Verify and upload an OTA image to your web server with option ```Upload Using: OTA_upload```.
 
