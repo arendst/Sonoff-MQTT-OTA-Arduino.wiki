@@ -24,6 +24,9 @@ The Sonoff RF needs some tweeking as the connection needed during programming be
 
 [Phalox](http://phalox.be/wp/electronics/itead-sonoff-slampher-custom-firmware-fix/) explains the case with a picture where you have to install a jumper wire for R21. I received the same result using a small screwdriver and shorting both solder pads of R21 while holding down the button during programming.
 
+Pairing a RF remote is the same as with iTead software:
+- two short button presses will blink a red led shortly and start RF signal recognition. Three longer blinks signal RF reception.
+- three short button presses will keep the red led on for some seconds and erase the known RF code.
 I was unable to pair the Sonoff RF 434MHz receiver with any of my KaKu switches so the RF functionality is a bit disappointing.
 
 ### Sonoff Dual
