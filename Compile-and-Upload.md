@@ -28,7 +28,7 @@ Pairing a RF remote is the same as with iTead software:
 - two short button presses will blink a red led shortly and start RF signal recognition. Three longer blinks signal RF reception.
 - three short button presses will keep the red led on for some seconds and erase the known RF code.
 
-I was unable to pair the Sonoff RF 434MHz receiver with any of my KaKu switches so the RF functionality is a bit disappointing.
+I was unable to pair the Sonoff RF 434MHz receiver with any of my KaKu switches so to me the RF functionality is a bit disappointing.
 
 ### Sonoff Dual
 <img alt="Dual GPIO0 grounded" src="https://github.com/arendst/arendst.github.io/blob/master/media/dual2a.jpg" width="230" align="right" /> 
