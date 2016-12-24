@@ -20,7 +20,7 @@ Version 2.0 and up support the following devices with Serial, Web and MQTT contr
 - [iTead Motor Clockwise/Anticlockwise](https://www.itead.cc/smart-home/motor-reversing-wifi-wireless-switch.html)
 
 ## Features
-<img alt="Sonoff" src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff4ch.jpg" height="320" align="right" /> 
+<img alt="Sonoff" src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoff4ch.jpg" width="250" align="right" /> 
 The following features are available:
 - Multiple devices can be addressed by MQTT ```GroupTopic```
 - Firmware upload by OTA or via web page upload
