@@ -22,13 +22,13 @@ Verify source and upload once to sonoff using the serial connection as shown in 
 <img alt="S20 Smart Socket" src="https://github.com/arendst/arendst.github.io/blob/master/media/sonoffrffix.jpg" width="230" align="right" /> 
 The Sonoff RF needs some tweeking as the connection needed during programming between the button and GPIO00 might not be present.
 
-[Phalox](http://phalox.be/wp/electronics/itead-sonoff-slampher-custom-firmware-fix/) explains the case with a picture where you have to install a jumper wire for R21. I received the same result using a small screwdriver and shorting both solder pads of R21 during programming.
+[Phalox](http://phalox.be/wp/electronics/itead-sonoff-slampher-custom-firmware-fix/) explains the case with a picture where you have to install a jumper wire for R21. I received the same result using a small screwdriver and shorting both solder pads of R21 while holding down the button during programming.
 
 I was unable to pair the Sonoff RF 434MHz receiver with any of my KaKu switches so the RF functionality is a bit disappointing.
 
 ### Sonoff Dual
 <img alt="Dual GPIO0 grounded" src="https://github.com/arendst/arendst.github.io/blob/master/media/dual2a.jpg" width="230" align="right" /> 
-Programming the Sonoff Dual is more difficult as the button is not connected to GPIO0 which is needed to put the ESP8266 in programming mode during power up.
+Programming the Sonoff Dual is also more difficult as the button is not connected to GPIO0 which is needed to put the ESP8266 in programming mode during power up.
 
 I suggest to solder a 4 pin header for the serial interface as shown in the image on the right (the vertical connector) and use the small inter layer VIA to ground GPIO0 using the GND pin from the button 0 and button 1 header.
 
