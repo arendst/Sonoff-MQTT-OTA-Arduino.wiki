@@ -35,20 +35,34 @@ Light toggle | | Toggle power
 Light 1 | | Turn power On
 Light 0 | | Turn power Off
 Light 2 | | Toggle power
-Light1 | 3.0.0 | (Dual/Dragon) Show current power state of relay1
-Light1 on | 3.0.0 | (Dual/Dragon) Turn relay1 power On
-Light1 off | 3.0.0 | (Dual/Dragon) Turn relay1 power Off
-Light1 toggle | 3.0.0 | (Dual/Dragon) Toggle relay1 power
-Light1 1 | 3.0.0 | (Dual/Dragon) Turn relay1 power On
-Light1 0 | 3.0.0 | (Dual/Dragon) Turn relay1 power Off
-Light1 2 | 3.0.0 | (Dual/Dragon) Toggle relay1 power
-Light2 | 3.0.0 | (Dual/Dragon) Show current power state of relay2
-Light2 on | 3.0.0 | (Dual/Dragon) Turn relay2 power On
-Light2 off | 3.0.0 | (Dual/Dragon) Turn relay2 power Off
-Light2 toggle | 3.0.0 | (Dual/Dragon) Toggle relay2 power
-Light2 1 | 3.0.0 | (Dual/Dragon) Turn relay2 power On
-Light2 0 | 3.0.0 | (Dual/Dragon) Turn relay2 power Off
-Light2 2 | 3.0.0 | (Dual/Dragon) Toggle relay2 power
+Light1 | 3.0.0 | (Dual/Dragon/4CH) Show current power state of relay1
+Light1 on | 3.0.0 | (Dual/Dragon/4CH) Turn relay1 power On
+Light1 off | 3.0.0 | (Dual/Dragon/4CH) Turn relay1 power Off
+Light1 toggle | 3.0.0 | (Dual/Dragon/4CH) Toggle relay1 power
+Light1 1 | 3.0.0 | (Dual/Dragon/4CH) Turn relay1 power On
+Light1 0 | 3.0.0 | (Dual/Dragon/4CH) Turn relay1 power Off
+Light1 2 | 3.0.0 | (Dual/Dragon/4CH) Toggle relay1 power
+Light2 | 3.0.0 | (Dual/Dragon/4CH) Show current power state of relay2
+Light2 on | 3.0.0 | (Dual/Dragon/4CH) Turn relay2 power On
+Light2 off | 3.0.0 | (Dual/Dragon/4CH) Turn relay2 power Off
+Light2 toggle | 3.0.0 | (Dual/Dragon/4CH) Toggle relay2 power
+Light2 1 | 3.0.0 | (Dual/Dragon/4CH) Turn relay2 power On
+Light2 0 | 3.0.0 | (Dual/Dragon/4CH) Turn relay2 power Off
+Light2 2 | 3.0.0 | (Dual/Dragon/4CH) Toggle relay2 power
+Light3 | 3.1.1 | (4CH) Show current power state of relay3
+Light3 on | 3.1.1 | (4CH) Turn relay3 power On
+Light3 off | 3.1.1 | (4CH) Turn relay3 power Off
+Light3 toggle | 3.1.1 | (4CH) Toggle relay3 power
+Light3 1 | 3.1.1 | (4CH) Turn relay3 power On
+Light3 0 | 3.1.1 | (4CH) Turn relay3 power Off
+Light3 2 | 3.1.1 | (4CH) Toggle relay3 power
+Light4 | 3.1.1 | (4CH) Show current power state of relay4
+Light4 on | 3.1.1 | (4CH) Turn relay4 power On
+Light4 off | 3.1.1 | (4CH) Turn relay4 power Off
+Light4 toggle | 3.1.1 | (4CH) Toggle relay4 power
+Light4 1 | 3.1.1 | (4CH) Turn relay4 power On
+Light4 0 | 3.1.1 | (4CH) Turn relay4 power Off
+Light4 2 | 3.1.1 | (4CH) Toggle relay4 power
 MessageFormat | 2.0.7 | Show current MQTT message format (0 = Legacy, 1 = JSON)
 MessageFormat 0 | 2.0.7 | (default) Send legacy messages
 MessageFormat 1 | 2.0.7 | Send JSON messages and Legacy power state message
@@ -90,7 +104,8 @@ Power4 2 | 3.1.1 | (4CH) Toggle relay4 power
 PowerOnState | 3.1.1 | Show current relay power on state
 PowerOnState 0 | 3.1.1 | Keep relay(s) off after power on
 PowerOnState 1 | 3.1.1 | Turn relay(s) on after power on
-PowerOnState 2 | 3.1.1 | (default) Turn relay(s) on as last saved
+PowerOnState 2 | 3.1.2 | Toggle relay(s) on from last saved
+PowerOnState 3 | 3.1.2 | (default) Turn relay(s) on as last saved
 PowerRetain | 3.0.0 | Show current MQTT power retain state
 PowerRetain on | 3.0.0 | Enable MQTT power retain on status update
 PowerRetain off | 3.0.0 | (default) Disable MQTT power retain on status update
