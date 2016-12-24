@@ -11,12 +11,15 @@ In the Arduino IDE for sonoff select from ```Tools Board Generic ESP8266 Module`
 - Upload Speed: 115200
 - Port: Your COM port connected to sonoff
 
-Update ```user_config.h``` with your specific MODULE (SONOFF, SONOFF_POW or ELECTRO_DRAGON), Wifi and MQTT parameters.
+Update ```user_config.h``` with your specific MODULE (SONOFF, SONOFF_2, SONOFF_POW or ELECTRO_DRAGON), Wifi and MQTT parameters.
 
 <img alt="Connection diagram" src="https://github.com/arendst/arendst.github.io/blob/master/media/ProgramESP8266.jpg" height="260" /><br/> 
 Verify source and upload once to sonoff using the serial connection as shown in [Peter Scargill's blog](http://tech.scargill.net/itead-slampher-and-sonoff). 
 
 **Do not connect AC power during the flash cable connection**. 
+
+### Sonoff RF
+The Sonoff RF needs some tweeking as the connection needed during programming between the button and GPIO00 might not be present. [Phalox](http://phalox.be/wp/electronics/itead-sonoff-slampher-custom-firmware-fix/) explains the case with a picture where you have to install a jumper wire for R21. I received the same result using a small screwdriver and shorting both solder pads of R21 during programming.
 
 ### Sonoff Dual
 <img alt="Dual GPIO0 grounded" src="https://github.com/arendst/arendst.github.io/blob/master/media/dual2a.jpg" width="230" align="right" /> 
