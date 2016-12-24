@@ -23,6 +23,8 @@ The Sonoff RF needs some tweeking as the connection needed during programming be
 
 [Phalox](http://phalox.be/wp/electronics/itead-sonoff-slampher-custom-firmware-fix/) explains the case with a picture where you have to install a jumper wire for R21. I received the same result using a small screwdriver and shorting both solder pads of R21 during programming.
 
+I was unable to pair the Sonoff RF 434MHz receiver with any of my KaKu switches so the RF functionality is a bit disappointing.
+
 ### Sonoff Dual
 <img alt="Dual GPIO0 grounded" src="https://github.com/arendst/arendst.github.io/blob/master/media/dual2a.jpg" width="230" align="right" /> 
 Programming the Sonoff Dual is more difficult as the button is not connected to GPIO0 which is needed to put the ESP8266 in programming mode during power up.
