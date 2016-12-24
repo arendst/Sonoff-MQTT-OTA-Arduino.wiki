@@ -19,7 +19,9 @@ Verify source and upload once to sonoff using the serial connection as shown in 
 **Do not connect AC power during the flash cable connection**. 
 
 ### Sonoff RF
-The Sonoff RF needs some tweeking as the connection needed during programming between the button and GPIO00 might not be present. [Phalox](http://phalox.be/wp/electronics/itead-sonoff-slampher-custom-firmware-fix/) explains the case with a picture where you have to install a jumper wire for R21. I received the same result using a small screwdriver and shorting both solder pads of R21 during programming.
+The Sonoff RF needs some tweeking as the connection needed during programming between the button and GPIO00 might not be present.
+
+[Phalox](http://phalox.be/wp/electronics/itead-sonoff-slampher-custom-firmware-fix/) explains the case with a picture where you have to install a jumper wire for R21. I received the same result using a small screwdriver and shorting both solder pads of R21 during programming.
 
 ### Sonoff Dual
 <img alt="Dual GPIO0 grounded" src="https://github.com/arendst/arendst.github.io/blob/master/media/dual2a.jpg" width="230" align="right" /> 
