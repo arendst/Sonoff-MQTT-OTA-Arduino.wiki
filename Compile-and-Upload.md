@@ -68,6 +68,11 @@ The pictures show for both the EU version (top) and the US version (bottom) wher
 
 Remember that during programming the Sonoff Touch is **NOT** connected to mains.
 
+### iTead Motor Clockwise/Anticlockwise
+This board provides a GPIO with two alternating relays of which one is always on.
+
+Programming the onboard PSA-B assy is possible when Rx (pin7), Tx (pin8) and Gnd (pin9) are connected to the FTDI interface, the button is pressed and USB power is provided.
+
 ### Upload image
 Verify and upload an OTA image to your web server with option ```Upload Using: OTA_upload```.
 
