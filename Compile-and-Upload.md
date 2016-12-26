@@ -11,7 +11,7 @@ In the Arduino IDE for sonoff select from ```Tools Board Generic ESP8266 Module`
 - Upload Speed: 115200
 - Port: Your COM port connected to sonoff
 
-Update ```user_config.h``` with your specific MODULE (SONOFF, SONOFF_2, SONOFF_POW or ELECTRO_DRAGON), Wifi and MQTT parameters.
+Update ```user_config.h``` with your specific MODULE (SONOFF, SONOFF_2, SONOFF_POW, MOTOR_CAC or ELECTRO_DRAGON), Wifi and MQTT parameters.
 
 <img alt="Connection diagram" src="https://github.com/arendst/arendst.github.io/blob/master/media/ProgramESP8266.jpg" height="260" /><br/> 
 Verify source and upload once to sonoff using the serial connection as shown in [Peter Scargill's blog](http://tech.scargill.net/itead-slampher-and-sonoff). 
@@ -64,7 +64,7 @@ Programming the Sonoff touch is as easy as the Sonoff Basic.
 <img alt="Sonoff Touch US" src="https://github.com/arendst/arendst.github.io/blob/master/media/touchus.jpg" width="230" align="right" /> 
 Remove the top PCA containing the ESP8285 from the assembly as shown in the pictures on the right.
 
-The pictures show for both the EU version (top) and the US version (bottom) where to connect your FTDI cable (Gnd, TxD, RxD and 3.3V). The GPIO00 pin needs to be connected to Ground to put the Sonoff Touch in programming mode.
+The pictures show for both the EU version (top) and the US version (bottom) where to connect your FTDI cable (Gnd, TxD, RxD and 3.3V). The GPIO0 pin needs to be connected to Ground to put the Sonoff Touch in programming mode.
 
 Remember that during programming the Sonoff Touch is **NOT** connected to mains.
 
