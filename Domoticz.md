@@ -22,6 +22,7 @@ Configure MQTT and Virtual Sensor hardware
     1. Remember it's Idx number
 
 ### Sonoff
+<img alt="Sonoff" src="https://github.com/arendst/arendst.github.io/blob/master/media/domoticz1.jpg" width="250" align="right" /> 
 Sonoff provides several ways of configuring Domoticz parameters.
 
 - Make updates to the Domoticz section of ```user_config.h``` but remember that these changes are only propagated if you also change the CFG_HOLDER define. This is NOT my preferred way of configuring.
