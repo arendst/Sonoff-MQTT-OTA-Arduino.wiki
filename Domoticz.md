@@ -24,7 +24,7 @@ Configure MQTT and Virtual Sensor hardware
 ### Sonoff
 Sonoff provides several ways of configuring Domoticz parameters.
 
-- Make updates to the Domoticz section of user_config.h but remember that these changes are only propagated if you also change the CFG_HOLDER define. This is NOT my preferred way of configuring.
+- Make updates to the Domoticz section of ```user_config.h``` but remember that these changes are only propagated if you also change the CFG_HOLDER define. This is NOT my preferred way of configuring.
     1. Set ```DOMOTICZ_OUT_TOPIC``` to ```domoticz/``` added with the ```Public Topic``` as defined in step 1.3
     2. Configure ```DOMOTICZ_RELAY_IDX1``` to the value read in step 4.1
 - Use the webinterface and select ```Configuration - Configure Domoticz```
@@ -40,5 +40,5 @@ Sonoff provides several ways of configuring Domoticz parameters.
 ### Domoticz    
 That's it! You can now switch Sonoff from the Domoticz user interface.
 
-7. On the Switches page scroll down and find your Switch as configured in step 3
-    1. Toggle the light bulb; Sonoff should respond
+- On the Switches page scroll down and find your Switch as configured in step 3
+    - Toggle the light bulb; Sonoff should respond
