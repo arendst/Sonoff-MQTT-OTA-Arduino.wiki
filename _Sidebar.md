@@ -12,6 +12,7 @@
 **Tips**
 - [**Sonoff for Newbies**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Sonoff-&-MQTT-for-Newbies)
 - [**Tips**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Tips)
+- [**Domoticz**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Domoticz)
 - [**Modified Kaku**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Modify-KaKu-to-WKaKu-Power-Socket)
 
 **User Experience**
