@@ -17,6 +17,11 @@ The following command tables are available:
 ### Main
 Command | Version | Description
 ------- | ------- | -----------
+BlinkCount | 3.1.6 | Show current BlinkCount
+BlinkCount 0 | 3.1.6 | Blink many times before restoring power state
+BlinkCount 1 .. 32000 | 3.1.6 | Set how many blinks before restoring power state
+BlinkTime | 3.1.6 | Show current BlinkTime in 0.1 seconds
+BlinkTime 2 .. 100 | 3.1.6 | Set BlinkTime with 0.1 seconds increment
 LedState | 1.0.13 | Show current led state as 0 to 7
 LedState off | 3.0.5 | Disable use of LED as much as possible
 LedState on | 1.0.13 | Show power state on led
@@ -32,37 +37,57 @@ Light | | Show current power state as On or Off
 Light on | | Turn power On
 Light off | | Turn power Off
 Light toggle | | Toggle power
+Light blink | 3.1.6 | Blink power
+Light blinkoff | 3.1.6 | Stop blinking power
 Light 1 | | Turn power On
 Light 0 | | Turn power Off
 Light 2 | | Toggle power
+Light 3 | 3.1.6 | Blink power
+Light 4 | 3.1.6 | Stop blinking power
 Light1 | 3.0.0 | (Dual/Dragon/4CH) Show current power state of relay1
 Light1 on | 3.0.0 | (Dual/Dragon/4CH) Turn relay1 power On
 Light1 off | 3.0.0 | (Dual/Dragon/4CH) Turn relay1 power Off
 Light1 toggle | 3.0.0 | (Dual/Dragon/4CH) Toggle relay1 power
+Light1 blink | 3.1.6 | (Dual/Dragon/4CH) Blink relay1 power
+Light1 blinkoff | 3.1.6 | (Dual/Dragon/4CH) Stop blinking relay1 power
 Light1 1 | 3.0.0 | (Dual/Dragon/4CH) Turn relay1 power On
 Light1 0 | 3.0.0 | (Dual/Dragon/4CH) Turn relay1 power Off
 Light1 2 | 3.0.0 | (Dual/Dragon/4CH) Toggle relay1 power
+Light1 3 | 3.1.6 | (Dual/Dragon/4CH) Blink relay1 power
+Light1 4 | 3.1.6 | (Dual/Dragon/4CH) Stop blinking relay1 power
 Light2 | 3.0.0 | (Dual/Dragon/4CH) Show current power state of relay2
 Light2 on | 3.0.0 | (Dual/Dragon/4CH) Turn relay2 power On
 Light2 off | 3.0.0 | (Dual/Dragon/4CH) Turn relay2 power Off
 Light2 toggle | 3.0.0 | (Dual/Dragon/4CH) Toggle relay2 power
+Light2 blink | 3.1.6 | (Dual/Dragon/4CH) Blink relay2 power
+Light2 blinkoff | 3.1.6 | (Dual/Dragon/4CH) Stop blinking relay2 power
 Light2 1 | 3.0.0 | (Dual/Dragon/4CH) Turn relay2 power On
 Light2 0 | 3.0.0 | (Dual/Dragon/4CH) Turn relay2 power Off
 Light2 2 | 3.0.0 | (Dual/Dragon/4CH) Toggle relay2 power
+Light2 3 | 3.1.6 | (Dual/Dragon/4CH) Blink relay2 power
+Light2 4 | 3.1.6 | (Dual/Dragon/4CH) Stop blinking relay2 power
 Light3 | 3.1.1 | (4CH) Show current power state of relay3
 Light3 on | 3.1.1 | (4CH) Turn relay3 power On
 Light3 off | 3.1.1 | (4CH) Turn relay3 power Off
 Light3 toggle | 3.1.1 | (4CH) Toggle relay3 power
+Light3 blink | 3.1.6 | (4CH) Blink relay3 power
+Light3 blinkoff | 3.1.6 | (4CH) Stop blinking relay3 power
 Light3 1 | 3.1.1 | (4CH) Turn relay3 power On
 Light3 0 | 3.1.1 | (4CH) Turn relay3 power Off
 Light3 2 | 3.1.1 | (4CH) Toggle relay3 power
+Light3 3 | 3.1.6 | (4CH) Blink relay3 power
+Light3 4 | 3.1.6 | (4CH) Stop blinking relay3 power
 Light4 | 3.1.1 | (4CH) Show current power state of relay4
 Light4 on | 3.1.1 | (4CH) Turn relay4 power On
 Light4 off | 3.1.1 | (4CH) Turn relay4 power Off
 Light4 toggle | 3.1.1 | (4CH) Toggle relay4 power
+Light4 blink | 3.1.6 | (4CH) Blink relay4 power
+Light4 blinkoff | 3.1.6 | (4CH) Stop blinking relay4 power
 Light4 1 | 3.1.1 | (4CH) Turn relay4 power On
 Light4 0 | 3.1.1 | (4CH) Turn relay4 power Off
 Light4 2 | 3.1.1 | (4CH) Toggle relay4 power
+Light4 3 | 3.1.6 | (4CH) Blink relay4 power
+Light4 4 | 3.1.6 | (4CH) Stop blinking relay4 power
 MessageFormat | 2.0.7 | Show current MQTT message format (0 = Legacy, 1 = JSON)
 MessageFormat 0 | 2.0.7 | (default) Send legacy messages
 MessageFormat 1 | 2.0.7 | Send JSON messages and Legacy power state message
@@ -70,37 +95,57 @@ Power | | Show current power state as On or Off
 Power on | | Turn power On
 Power off | | Turn power Off
 Power toggle | | Toggle power
+Power blink | 3.1.6 | Blink power
+Power blinkoff | 3.1.6 | Stop blinking power
 Power 1 | | Turn power On
 Power 0 | | Turn power Off
 Power 2 | | Toggle power
+Power 3 | 3.1.6 | Blink power
+Power 4 | 3.1.6 | Stop blinking power
 Power1 | 3.0.0 | (Dual/Dragon/4CH) Show current power state of relay1
 Power1 on | 3.0.0 | (Dual/Dragon/4CH) Turn relay1 power On
 Power1 off | 3.0.0 | (Dual/Dragon/4CH) Turn relay1 power Off
 Power1 toggle | 3.0.0 | (Dual/Dragon/4CH) Toggle relay1 power
+Power1 blink | 3.1.6 | (Dual/Dragon/4CH) Blink relay1 power
+Power1 blinkoff | 3.1.6 | (Dual/Dragon/4CH) Stop blinking relay1 power
 Power1 1 | 3.0.0 | (Dual/Dragon/4CH) Turn relay1 power On
 Power1 0 | 3.0.0 | (Dual/Dragon/4CH) Turn relay1 power Off
 Power1 2 | 3.0.0 | (Dual/Dragon/4CH) Toggle relay1 power
+Power1 3 | 3.1.6 | (Dual/Dragon/4CH) Blink relay1 power
+Power1 4 | 3.1.6 | (Dual/Dragon/4CH) Stop blinking relay1 power
 Power2 | 3.0.0 | (Dual/Dragon/4CH) Show current power state of relay2
 Power2 on | 3.0.0 | (Dual/Dragon/4CH) Turn relay2 power On
 Power2 off | 3.0.0 | (Dual/Dragon/4CH) Turn relay2 power Off
 Power2 toggle | 3.0.0 | (Dual/Dragon/4CH) Toggle relay2 power
+Power2 blink | 3.1.6 | (Dual/Dragon/4CH) Blink relay2 power
+Power2 blinkoff | 3.1.6 | (Dual/Dragon/4CH) Stop blinking relay2 power
 Power2 1 | 3.0.0 | (Dual/Dragon/4CH) Turn relay2 power On
 Power2 0 | 3.0.0 | (Dual/Dragon/4CH) Turn relay2 power Off
 Power2 2 | 3.0.0 | (Dual/Dragon/4CH) Toggle relay2 power
+Power2 3 | 3.1.6 | (Dual/Dragon/4CH) Blink relay2 power
+Power2 4 | 3.1.6 | (Dual/Dragon/4CH) Stop blinking relay2 power
 Power3 | 3.1.1 | (4CH) Show current power state of relay3
 Power3 on | 3.1.1 | (4CH) Turn relay3 power On
 Power3 off | 3.1.1 | (4CH) Turn relay3 power Off
 Power3 toggle | 3.1.1 | (4CH) Toggle relay3 power
+Power3 blink | 3.1.6 | (4CH) Blink relay3 power
+Power3 blinkoff | 3.1.6 | (4CH) Stop blinking relay3 power
 Power3 1 | 3.1.1 | (4CH) Turn relay3 power On
 Power3 0 | 3.1.1 | (4CH) Turn relay3 power Off
 Power3 2 | 3.1.1 | (4CH) Toggle relay3 power
+Power3 3 | 3.1.6 | (4CH) Blink relay3 power
+Power3 4 | 3.1.6 | (4CH) Stop blinking relay3 power
 Power4 | 3.1.1 | (4CH) Show current power state of relay4
 Power4 on | 3.1.1 | (4CH) Turn relay4 power On
 Power4 off | 3.1.1 | (4CH) Turn relay4 power Off
 Power4 toggle | 3.1.1 | (4CH) Toggle relay4 power
+Power4 blink | 3.1.6 | (4CH) Blink relay4 power
+Power4 blinkoff | 3.1.6 | (4CH) Stop blinking relay4 power
 Power4 1 | 3.1.1 | (4CH) Turn relay4 power On
 Power4 0 | 3.1.1 | (4CH) Turn relay4 power Off
 Power4 2 | 3.1.1 | (4CH) Toggle relay4 power
+Power4 3 | 3.1.6 | (4CH) Blink relay4 power
+Power4 4 | 3.1.6 | (4CH) Stop blinking relay4 power
 PowerOnState | 3.1.1 | Show current relay power on state
 PowerOnState 0 | 3.1.1 | Keep relay(s) off after power on
 PowerOnState 1 | 3.1.1 | Turn relay(s) on after power on
