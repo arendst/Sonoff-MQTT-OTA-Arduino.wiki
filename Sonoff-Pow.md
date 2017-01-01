@@ -45,6 +45,7 @@ stat/pow1/RESULT {"StatusPWR":{"Voltage":214, "Current":"0.247", "Power":53, "To
 
 ### Meaning
 The presented information has the following meaning:
+
 Legacy | JSON | Unit | Description
 ------ | ---- | ---- | -----------
 YESTERDAY_ENERGY | Yesterday | kWh | Total Energy usage between 00:00 and 24:00 yesterday
