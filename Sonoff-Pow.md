@@ -1,3 +1,23 @@
+## Calibration
+Sonoff Pow might need calibration as correct measurements are influenced by hardware and timing differences.
+
+I used the following procedure to calibrate.
+
+1. Prerequisites
+    - Calibrated multimeter ;-)
+    - Optional calibrated power meter ;-)
+    - 60W light bulb
+2. Enable the calibration commands by updating define ```USE_POWERCALIBRATION``` in ```user_config.h```
+3. Recompile and upload to Sonoff Pow
+4. Connect the Pow to the optional power meter.
+5. Connect the 60W light bulb
+6. Open a webbrowser to Pow showing the main page and another webbrowser showing the Console
+7. Turn power on and wait a few seconds for the pow to settle on a stable power reading
+8. Verify the power reading with the power meter or expected 60W and if needed change the power offset value with command ```HLWPcal```
+9. Verify the voltage reading with the multimeter and if needed change the voltage offset value with command ```HLWUcal```
+10. Verify the current reading with the calculated value of P (step 8) / U (step 9) and if needed change the current offset with command ```HLWIcal```
+11. Optionally disable the calibration commands by recompiling and uploading the firmware
+
 ## Result explanation
 The Sonoff Pow can provide Energy, Power, Voltage and Current information in different ways.
 
