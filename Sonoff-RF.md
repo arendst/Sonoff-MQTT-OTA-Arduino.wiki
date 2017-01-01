@@ -1,4 +1,4 @@
-### Pairing a RF remote control
+## Pairing a RF remote control
 During programming a connection for R21 is needed in order to use a button press to ground GPIO0.
 
 To pair a RF remote control with the Sonoff RF it is important that there is NO connection made for R21.

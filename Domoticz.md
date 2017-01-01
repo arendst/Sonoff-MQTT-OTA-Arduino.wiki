@@ -1,13 +1,13 @@
 <img alt="Sonoff" src="https://github.com/arendst/arendst.github.io/blob/master/media/domoticz2.jpg" width="250" align="right" /> 
 Sonoff supports Domoticz MQTT 'out of the box'. Find below the procedure to start using it.
 
-### Assumptions
+## Assumptions
 The following servers should be made available:
 
 - You have installed/access to a MQTT server and made contact with your sonoff
 - You have installed Domoticz
 
-### Domoticz
+## Domoticz
 Configure MQTT and Virtual Sensor hardware
 
 1. On the hardware page add Type ```MQTT Client Gateway with LAN interface```
@@ -22,7 +22,7 @@ Configure MQTT and Virtual Sensor hardware
 4. On the Devices page find the new switch by it's name
     1. Remember it's Idx number
 
-### Sonoff
+## Sonoff
 <img alt="Sonoff" src="https://github.com/arendst/arendst.github.io/blob/master/media/domoticz1.jpg" width="250" align="right" /> 
 Sonoff provides several ways of configuring Domoticz parameters.
 
@@ -39,7 +39,7 @@ Sonoff provides several ways of configuring Domoticz parameters.
     1. ```DomoticzOutTopic``` with ```domoticz/``` added with the ```Public Topic``` as defined in step 1.3
     2. ```DomoticzIdx1``` with the value read in step 4.1
 
-### Domoticz    
+## Domoticz    
 That's it! You can now switch Sonoff from the Domoticz user interface.
 
 - On the Switches page scroll down and find your Switch as configured in step 3
