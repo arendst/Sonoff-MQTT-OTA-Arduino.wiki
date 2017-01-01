@@ -11,7 +11,8 @@
 
 **Tips**
 - [**MQTT for Newbies**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/MQTT-for-Newbies)
-- [**Tips**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Tips)
+- [**Sonoff RF**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Sonoff-RF)
+- [**General**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Tips)
 - [**Domoticz**](https://github.com/arendst/Sonoff-MQTT-OTA-Arduino/wiki/Domoticz)
 
 **User Experience**
