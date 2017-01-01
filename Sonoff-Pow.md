@@ -5,16 +5,16 @@ The Sonoff Pow can provide Energy, Power, Voltage and Current information in dif
 The preffered way is using the periodic telemetry data. Setting ```teleperiod 300``` will send telemetry data every 5 minutes. Depending on messageformat and mqttunits the result would be:
 
 - Result when ```messageformat 0``` (Legacy) and ```mqttunits 0```: 
-    ```
-    tele/pow1/YESTERDAY_ENERGY 0.234
-    tele/pow1/TODAY_ENERGY 0.016
-    tele/pow1/PERIOD_ENERGY 5
-    tele/pow1/CURRENT_POWER 53
-    tele/pow1/POWER_FACTOR 1.00
-    tele/pow1/VOLTAGE 214
-    tele/pow1/CURRENT 0.247
-    tele/pow1/TIME 2017-01-01T13:50:17
-    ```
+```
+tele/pow1/YESTERDAY_ENERGY 0.234
+tele/pow1/TODAY_ENERGY 0.016
+tele/pow1/PERIOD_ENERGY 5
+tele/pow1/CURRENT_POWER 53
+tele/pow1/POWER_FACTOR 1.00
+tele/pow1/VOLTAGE 214
+tele/pow1/CURRENT 0.247
+tele/pow1/TIME 2017-01-01T13:50:17
+```
 - Result when ```messageformat 0``` (Legacy) and ```mqttunits 1```:
 ```
 tele/pow1/YESTERDAY_ENERGY 0.234 kWh
