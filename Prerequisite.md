@@ -12,7 +12,7 @@ Optionally install php and a local web server (ie apache) for OTA and copy direc
 ### "Over The Air" updates
 If you want to be able to upload the OTA file from the IDE to your web server perform the following changes to the Arduino IDE environment:
 
-- Copy file ```espupload.py``` to directory ```portable\packages\esp8266\hardware\esp8266\2.3.0\tools``` and change LOCALADDR to refer to your web server
+- Copy file ```espupload.py``` to directory ```portable\packages\esp8266\hardware\esp8266\2.3.0\tools``` and change HOST_ADDR to refer to your web server
 - Replace files ```boards.txt``` and ```platform.txt``` in directory ```portable\packages\esp8266\hardware\esp8266\2.3.0```
 
 This will provide an additional option ```Tools - Upload Using: OTA_upload```.
