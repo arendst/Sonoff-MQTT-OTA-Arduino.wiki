@@ -21,7 +21,7 @@ BlinkCount | 3.1.6 | Show current BlinkCount
 BlinkCount 0 | 3.1.6 | Blink many times before restoring power state
 BlinkCount 1 .. 32000 | 3.1.6 | Set how many blinks before restoring power state
 BlinkTime | 3.1.6 | Show current BlinkTime in 0.1 seconds
-BlinkTime 2 .. 100 | 3.1.6 | Set BlinkTime with 0.1 seconds increment
+BlinkTime 2 .. 3600 | 3.1.6 | Set BlinkTime with 0.1 seconds increment
 LedState | 1.0.13 | Show current led state as 0 to 7
 LedState off | 3.0.5 | Disable use of LED as much as possible
 LedState on | 1.0.13 | Show power state on led
@@ -159,7 +159,7 @@ PowerRetain 0 | 3.0.0 | (default) Disable MQTT power retain on status update
 PulseTime | 3.0.6 | Show current PulseTime in 0.1 seconds
 PulseTime off | 3.0.6 | (Default) Disable use of PulseTime
 PulseTime 0 | 3.0.6 | (Default) Disable use of PulseTime
-PulseTime 1 .. 100 | 3.0.6 | Set PulseTime with 0.1 seconds increment
+PulseTime 1 .. 3600 | 3.0.6 | Set PulseTime with 0.1 seconds increment
 
 ### Management
 Command | Version | Description
