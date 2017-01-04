@@ -159,7 +159,8 @@ PowerRetain 0 | 3.0.0 | (default) Disable MQTT power retain on status update
 PulseTime | 3.0.6 | Show current PulseTime in 0.1 seconds
 PulseTime off | 3.0.6 | (Default) Disable use of PulseTime
 PulseTime 0 | 3.0.6 | (Default) Disable use of PulseTime
-PulseTime 1 .. 3600 | 3.0.6 | Set PulseTime with 0.1 seconds increment
+PulseTime 1 .. 111 | 3.0.6 | Set PulseTime with 0.1 seconds increment
+PulseTime 112 .. 64900 | 3.1.9 | Set PulseTime with 1 seconds increment starting with 12 seconds (113 = 13 seconds etc.)
 
 ### Management
 Command | Version | Description
