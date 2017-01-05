@@ -4,7 +4,7 @@ Starting with version 2.0.0 UNTIL version 3.0.0 commands are allowed like ```cmn
 
 Starting with version 3.0.0 commands are allowed like ```cmnd/sonoff/<command><relay>``` to address a specific relay where applicable.
 
-Use [this link](https://drive.google.com/file/d/0B01KnhC_rGurRWZTLTlEQU1hUk0/view?usp=sharing) to show all commands in one document.
+Use [this link](https://docs.google.com/spreadsheets/d/1JZc5GuVlFEYafDTJu1cxwqsMlqyRxI81mXgOphHAScY/edit?usp=sharing) to show all commands in one document.
 
 The following command tables are available:
 - Main
