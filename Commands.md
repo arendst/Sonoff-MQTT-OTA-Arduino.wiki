@@ -167,6 +167,9 @@ PulseTime 112 .. 64900 | 3.1.9 | Set PulseTime with 1 seconds increment starting
 ### Management
 Command | Version | Description
 ------- | ------- | -----------
+FriendlyName | 3.1.16 | Show friendly name as used by Alexa
+FriendlyName 1 | 3.1.16 | Reset friendly name to ```user_config.h``` value
+FriendlyName \<your-name\>1 | 3.1.16 | Set friendly name
 OtaUrl | | Show current otaurl
 OtaUrl 1 | | Reset otaurl to ```user_config.h``` value
 OtaUrl \<your-otaurl\> | | Set otaurl
