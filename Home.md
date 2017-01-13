@@ -40,4 +40,4 @@ The following features are available:
 - Amazon Echo (Alexa) support
 
 ## Community
-See [Community](https://groups.google.com/d/forum/sonoffusers) for forum and user experiences
+See [Community](https://groups.google.com/d/forum/sonoffusers) for forum and additional user experience
