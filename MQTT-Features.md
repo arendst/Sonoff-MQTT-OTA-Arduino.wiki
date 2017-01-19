@@ -2,7 +2,7 @@ Sonoff responds to the following MQTT commands using MQTT Topic for ```cmnd/sono
 
 - the relay can be controlled with ```cmnd/sonoff/power on```, ```cmnd/sonoff/power off``` or ```cmnd/sonoff/power toggle```. The LED will blink twice and sends a MQTT status message like ```stat/sonoff/POWER ON```. The same function can be initiated with ```cmnd/sonoff/light on```.
 
-- starting with version 3.0.0 the power state message can be send with the retain flag set. Enable this with ```cmnd/sonoff/PowerRetain on```.
+- starting with version 3.0.0 the power state message can be sent with the retain flag set. Enable this with ```cmnd/sonoff/PowerRetain on```.
 
 - starting with version 3.0.0 for sonoff dual the relays need to be addressed with ```cmnd/sonoff/power1 toggle``` and ```cmnd/sonoff/power2 toggle```. From version 2.0.0 until version 3.0.0 the relays could be addressed with ```cmnd/sonoff/1/power toggle``` and ```cmnd/sonoff/2/power toggle```.
 
@@ -18,8 +18,8 @@ Sonoff responds to the following MQTT commands using MQTT Topic for ```cmnd/sono
 
 - Sonoff Pow status can be retreived with ```cmnd/sonoff/status 8``` or periodically every 5 minutes using ```cmnd/sonoff/TelePeriod 300```. If units appended to the message are needed execute command ```cmnd/sonoff/MqttUnits on```.
 
-- When a Sonoff Pow threshold like PowerLow has been met a message ```tele/sonoff/POWER_LOW ON``` will be send. When the error is corrected a message ```tele/sonoff/POWER_LOW OFF``` will be send.
+- When a Sonoff Pow threshold like PowerLow has been met a message ```tele/sonoff/POWER_LOW ON``` will be sent. When the error is corrected a message ```tele/sonoff/POWER_LOW OFF``` will be sent.
 
 Most MQTT commands will result in a status feedback like ```stat/sonoff/POWER ON``` and/or {"POWER":"ON"} depending of ```cmnd/sonoff/MessageFormat Legacy|JSON```. The power state will ALWAYS be returned in Legacy mode (for easy triggering by home automation tool) and optionally in JSON.
 
-Telemetry data wil be send by prefix ```tele``` like ```tele/sonoff/TEMPERATURE 24.7```
+Telemetry data will be sent by prefix ```tele``` like ```tele/sonoff/TEMPERATURE 24.7```
