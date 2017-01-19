@@ -1,15 +1,15 @@
 Find below some background and other information.
 
 ### Topic, GroupTopic and FallBack Topic
-Initially I had one, by MQTT configurable topic planned called TOPIC but soon found out that two sonoffs come online with the same topic this would be a challenge at least...
+Initially I had one MQTT configurable topic planned called TOPIC but soon found out that when two sonoffs come online with the same topic this would be a challenge at least...
 
 I then introduced a unique, non-configurable topic which I call fallback topic that allows me to always change the MQTT configurable topic to a new unique topic. This fallback topic is just what it is meant to be: A FALLBACK TOPIC in case of emergency.
 
 All MQTT status messages will be sent using the configurable TOPIC which should be made unique by the user. It might be called  bedroom  but it could also have been called  titanic10  as long as the user knows what it is and where to find it.
 
-Having two sonoffs with the same topic allowed for MQTT commands to be sent once to make them act in sono. That inspired me to add a third topic to subscribe to which I call GROUPTOPIC. Sonoffs with the same GROUPTOPIC will react to the same MQTT command. I use it to update firmware to all my sonoffs usings seperate groups for plain sonoff, pow sonoffs and th sonoffs.
+Having two sonoffs with the same topic allowed for MQTT commands to be sent once to make them act in sono. That inspired me to add a third topic to subscribe to which I call GROUPTOPIC. Sonoffs with the same GROUPTOPIC will react to the same MQTT command. I use it to update firmware to all my sonoffs using separate groups for plain sonoff, pow sonoffs and th sonoffs.
 
-BTW changing TOPIC can be done online using the fallback topic and is only needed once. There is no need to change user_config.h all the time as many users seem to think they have to do with any new release. All changes are stored in flash and I make a lot of effort to keep these changes available between versions.
+BTW changing TOPIC can be done online using the fallback topic and is only needed once. There is no need to change user_config.h all the time, as many users seem to think they have to do with any new release. All changes are stored in flash and I make a lot of effort to keep these changes available between versions.
 
 ### For Flash afficionados
 - To stop saving parameter changes to Flash or Spiffs use command ```SaveData off```.
