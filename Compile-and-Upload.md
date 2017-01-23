@@ -11,9 +11,9 @@ In the Arduino IDE for sonoff select from ```Tools Board Generic ESP8266 Module`
 - Upload Speed: 115200
 - Port: Your COM port connected to sonoff
 
-Load the file sonoff.ino into the IDE and verify (or compile) the project.
+Load the file ```sonoff.ino``` into the IDE and verify (or compile) the project.
 
-Update ```user_config.h``` with your specific MODULE (SONOFF, SONOFF_2, SONOFF_POW, MOTOR_CAC or ELECTRO_DRAGON), Wifi and MQTT parameters.
+Update ```user_config.h``` with your specific MODULE (SONOFF, SONOFF_2, SONOFF_POW, MOTOR_CAC or ELECTRO_DRAGON) until version 4, Wifi and MQTT parameters.
 
 Upload the project once to sonoff using the serial connection as shown in [Peter Scargill's blog](http://tech.scargill.net/itead-slampher-and-sonoff). See below for specific Sonoff Module information.
 <img alt="Connection diagram" src="https://github.com/arendst/arendst.github.io/blob/master/media/ProgramESP8266.jpg" height="260" /><br/> 
@@ -81,4 +81,4 @@ Verify and upload an OTA image to your web server with option ```Upload Using: O
 
 Since version 1.0.26 you may also use sonoffs web server and upload the file directly.
 
-Enable debug messages by selecting option Tools Debug Port: Serial.
+Enable debug messages with command ```seriallog 3```.
