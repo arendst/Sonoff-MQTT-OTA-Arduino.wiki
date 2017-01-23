@@ -24,6 +24,11 @@ BlinkCount 0 | 3.1.6 | Blink many times before restoring power state
 BlinkCount 1 .. 32000 | 3.1.6 | Set how many blinks before restoring power state
 BlinkTime | 3.1.6 | Show current BlinkTime in 0.1 seconds
 BlinkTime 2 .. 3600 | 3.1.6 | Set BlinkTime with 0.1 seconds increment
+LedPower | 4.0.0 | Show current led power state as On or Off
+LedPower off | 4.0.0 | Turn led AND LedState Off
+LedPower on | 4.0.0 | Turn led On AND LedState Off
+LedPower 0 | 4.0.0 | Turn led AND LedState Off
+LedPower 1 | 4.0.0 | Turn led On AND LedState Off
 LedState | 1.0.13 | Show current led state as 0 to 7
 LedState off | 3.0.5 | Disable use of LED as much as possible
 LedState on | 1.0.13 | Show power state on led
@@ -90,9 +95,9 @@ Light4 0 | 3.1.1 | (4CH) Turn relay4 power Off
 Light4 2 | 3.1.1 | (4CH) Toggle relay4 power
 Light4 3 | 3.1.6 | (4CH) Blink relay4 power
 Light4 4 | 3.1.6 | (4CH) Stop blinking relay4 power
-MessageFormat | 2.0.7 | Show current MQTT message format (0 = Legacy, 1 = JSON)
-MessageFormat 0 | 2.0.7 | (default) Send legacy messages
-MessageFormat 1 | 2.0.7 | Send JSON messages and Legacy power state message
+MessageFormat | 2.0.7 | (Until 4.0.0) Show current MQTT message format (0 = Legacy, 1 = JSON)
+MessageFormat 0 | 2.0.7 | (Until 4.0.0) (default) Send legacy messages
+MessageFormat 1 | 2.0.7 | (Until 4.0.0) Send JSON messages and Legacy power state message
 Power | | Show current power state as On or Off
 Power on | | Turn power On
 Power off | | Turn power Off
@@ -262,9 +267,9 @@ ButtonTopic \<your-topic\> | 1.0.10 | Set MQTT button topic
 GroupTopic | | Show current MQTT group topic
 GroupTopic 1 | | Reset MQTT group topic to ```user_config.h``` value and restart
 GroupTopic \<your-grouptopic\> | | Set MQTT group topic and restart
-MessageFormat | 2.0.7 | Show current MQTT message format (0 = Legacy, 1 = JSON)
-MessageFormat 0 | 2.0.7 | (default) Send legacy messages
-MessageFormat 1 | 2.0.7 | Send JSON messages if possible
+MessageFormat | 2.0.7 | (Until 4.0.0) Show current MQTT message format (0 = Legacy, 1 = JSON)
+MessageFormat 0 | 2.0.7 | (Until 4.0.0) (default) Send legacy messages
+MessageFormat 1 | 2.0.7 | (Until 4.0.0) Send JSON messages and Legacy power state message
 MqttClient | 1.0.22 | Show current MQTT client
 MqttClient 1 | 1.0.22 | Reset MQTT client to ```user_config.h``` value and restart
 MqttClient \<your-client\> | 1.0.22 | Set MQTT client and restart. May use wildcard %06X to be replaced by last six characters of MAC address
@@ -277,19 +282,33 @@ MqttPassword \<your-password\> | 1.0.22 | Set MQTT password and restart
 MqttPort | 1.0.22 | Show current MQTT port
 MqttPort 1 | 1.0.22 | Reset MQTT port to ```user_config.h``` value and restart
 MqttPort \<your-port\> | 1.0.22 | Set MQTT port between 2 and 32766 and restart
-MqttUser | 1.0.22 | Show current MQTT user name
-MqttUser 1 | 1.0.22 | Reset MQTT user name to ```user_config.h``` value and restart
-MqttUser \<your-user\> | 1.0.22 | Set MQTT user name and restart
-MqttUnits | 2.0.5 | Show current MqttUnits state
-MqttUnits on | 2.0.5 | Add units to MQTT messages
-MqttUnits off | 2.0.5 | (default) Do not show units to MQTT messages
-MqttUnits 1 | 2.0.5 | Add units to MQTT messages
-MqttUnits 0 | 2.0.5 | (default) Do not show units to MQTT messages
+MqttUser | 1.0.22 | (Until 4.0.0) Show current MQTT user name
+MqttUser 1 | 1.0.22 | (Until 4.0.0) Reset MQTT user name to ```user_config.h``` value and restart
+MqttUser \<your-user\> | 1.0.22 | (Until 4.0.0) Set MQTT user name and restart
+MqttUnits | 2.0.5 | (Until 4.0.0) Show current MqttUnits state
+MqttUnits on | 2.0.5 | (Until 4.0.0) Add units to MQTT messages
+MqttUnits off | 2.0.5 | (Until 4.0.0) (default) Do not show units to MQTT messages
+Units 1 | 4.0.0 | Add units to messages
+Units 0 | 4.0.0 | (default) Do not show units to messages
+Units | 4.0.0 | Show current Units state
+Units on | 4.0.0 | Add units to messages
+Units off | 4.0.0 | (default) Do not show units to messages
+Units 1 | 4.0.0 | Add units to messages
+Units 0 | 4.0.0 | (default) Do not show units to messages
 PowerRetain | 3.0.0 | Show current MQTT power retain state
 PowerRetain on | 3.0.0 | Enable MQTT power retain on status update
 PowerRetain off | 3.0.0 | (default) Disable MQTT power retain on status update
 PowerRetain 1 | 3.0.0 | Enable MQTT power retain on status update
 PowerRetain 0 | 3.0.0 | (default) Disable MQTT power retain on status update
+SwitchRetain | 4.0.0 | Show current button MQTT retain flag state
+SwitchRetain on | 4.0.0 | Set ButtonTopic to Topic and enable MQTT retain flag on button press
+SwitchRetain off | 4.0.0 | (default) Disable use of MQTT retain flag
+SwitchRetain 1 | 4.0.0 | Set ButtonTopic to Topic and enable MQTT retain flag on button press
+SwitchRetain 0 | 4.0.0 | (default) Disable use of MQTT retain flag
+SwitchTopic | 4.0.0 | Show current MQTT button topic
+SwitchTopic 0 | 4.0.0 | Disable use of MQTT button topic
+SwitchTopic 1 | 4.0.0 | Set MQTT button topic to Topic
+SwitchTopic \<your-topic\> | 4.0.0 | Set MQTT button topic
 TelePeriod | 1.0.28 | Show current telemetry period in seconds
 TelePeriod off | 1.0.28 | Disable telemetry messages
 TelePeriod 0 | 1.0.28 | Disable telemetry messages
@@ -324,7 +343,7 @@ WebLog 2 | 1.0.27 | Show error and info messages
 WebLog 3 | 1.0.27 | Show error, info and debug messages
 WebLog 4 | 1.0.27 | Show all messages
 
-### Sonoff Pow additions
+### Sonoff Pow
 Command | Version | Description
 ------- | ------- | -----------
 CurrentHigh | 2.0.6 | Show current current high threshold value
@@ -399,6 +418,33 @@ DomoticzUpdateTimer | 2.0.7 | Show current Domoticz update timer value in second
 DomoticzUpdateTimer off | 2.0.7 | (default) Disable sending interrim Domoticz status
 DomoticzUpdateTimer 0 | 2.0.7 | (default) Disable sending interrim Domoticz status
 DomoticzUpdateTimer \<your-secs\> | 2.0.7 | Send status to Domoticz between every 1 and 3600 seconds
+
+### WS2812 Led strip/ring
+Command | Version | Description
+------- | ------- | -----------
+Color | 4.0.0 | Show current strip/ring color setting as RRGGBB
+Color \<RRGGBB\> | 4.0.0 | Set strip/ring color to RRGGBB hexadecimal value
+Dimmer | 4.0.0 | Show current dimmer setting from 0 to 100%
+Dimmer 0 - 100 | 4.0.0 | Set dimmer value from 0 to 100%
+Fade | 4.0.0 | Show current color fade state
+Fade Off | 4.0.0 | (default) Do not use fade while changing colors
+Fade On | 4.0.0 | Use fade while changing colors
+Fade 0 | 4.0.0 | (default) Do not use fade while changing colors
+Fade 1 | 4.0.0 | Use fade while changing colors
+Led1 - Led\<pixelcount\> | 4.0.0 | Show specific led current color as RRGGBB
+Led1 - Led\<pixelcount\> \<RRGGBB\> | 4.0.0 | Set specific led to desired color RRGGBB
+LedTable | 4.0.0 | Show current Led table color correction state
+LedTable Off | 4.0.0 | (default) Do not use Led table for color correction
+LedTable On | 4.0.0 | Use Led table for color correction
+LedTable 0 | 4.0.0 | (default) Do not use Led table for color correction
+LedTable 1 | 4.0.0 | Use Led table for color correction
+Pixels | 4.0.0 | Show current pixel count
+Pixels \<count\> | 4.0.0 | Set amount of pixels in strip or ring up to 256
+Scheme | 4.0.0 | Show current selected scheme
+Scheme 0 | 4.0.0 | (default) Use single color for all leds in strip/ring
+Scheme 1 | 4.0.0 | Show clock
+Speed | 4.0.0 | Show current fade speed selection
+Speed 1 - 5 | 4.0.0 | Select desired fade speed from 1 = fast to 5 = slow
 
 ### Optional
 Command | Version | Description
