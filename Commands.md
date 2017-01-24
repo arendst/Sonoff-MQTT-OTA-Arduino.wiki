@@ -24,11 +24,11 @@ BlinkCount 0 | 3.1.6 | Blink many times before restoring power state
 BlinkCount 1 .. 32000 | 3.1.6 | Set how many blinks before restoring power state
 BlinkTime | 3.1.6 | Show current BlinkTime in 0.1 seconds
 BlinkTime 2 .. 3600 | 3.1.6 | Set BlinkTime with 0.1 seconds increment
-LedPower | 4.0.0 | Show current led power state as On or Off
-LedPower off | 4.0.0 | Turn led AND LedState Off
-LedPower on | 4.0.0 | Turn led On AND LedState Off
-LedPower 0 | 4.0.0 | Turn led AND LedState Off
-LedPower 1 | 4.0.0 | Turn led On AND LedState Off
+LedPower | 3.2.9 | Show current led power state as On or Off
+LedPower off | 3.2.9 | Turn led AND LedState Off
+LedPower on | 3.2.9 | Turn led On AND LedState Off
+LedPower 0 | 3.2.9 | Turn led AND LedState Off
+LedPower 1 | 3.2.9 | Turn led On AND LedState Off
 LedState | 1.0.13 | Show current led state as 0 to 7
 LedState off | 3.0.5 | Disable use of LED as much as possible
 LedState on | 1.0.13 | Show power state on led
@@ -300,15 +300,15 @@ PowerRetain on | 3.0.0 | Enable MQTT power retain on status update
 PowerRetain off | 3.0.0 | (default) Disable MQTT power retain on status update
 PowerRetain 1 | 3.0.0 | Enable MQTT power retain on status update
 PowerRetain 0 | 3.0.0 | (default) Disable MQTT power retain on status update
-SwitchRetain | 4.0.0 | Show current button MQTT retain flag state
-SwitchRetain on | 4.0.0 | Set ButtonTopic to Topic and enable MQTT retain flag on button press
-SwitchRetain off | 4.0.0 | (default) Disable use of MQTT retain flag
-SwitchRetain 1 | 4.0.0 | Set ButtonTopic to Topic and enable MQTT retain flag on button press
-SwitchRetain 0 | 4.0.0 | (default) Disable use of MQTT retain flag
-SwitchTopic | 4.0.0 | Show current MQTT button topic
-SwitchTopic 0 | 4.0.0 | Disable use of MQTT button topic
-SwitchTopic 1 | 4.0.0 | Set MQTT button topic to Topic
-SwitchTopic \<your-topic\> | 4.0.0 | Set MQTT button topic
+SwitchRetain | 3.2.9 | Show current button MQTT retain flag state
+SwitchRetain on | 3.2.9 | Set ButtonTopic to Topic and enable MQTT retain flag on button press
+SwitchRetain off | 3.2.9 | (default) Disable use of MQTT retain flag
+SwitchRetain 1 | 3.2.9 | Set ButtonTopic to Topic and enable MQTT retain flag on button press
+SwitchRetain 0 | 3.2.9 | (default) Disable use of MQTT retain flag
+SwitchTopic | 3.2.9 | Show current MQTT button topic
+SwitchTopic 0 | 3.2.9 | Disable use of MQTT button topic
+SwitchTopic 1 | 3.2.9 | Set MQTT button topic to Topic
+SwitchTopic \<your-topic\> | 3.2.9 | Set MQTT button topic
 TelePeriod | 1.0.28 | Show current telemetry period in seconds
 TelePeriod off | 1.0.28 | Disable telemetry messages
 TelePeriod 0 | 1.0.28 | Disable telemetry messages
@@ -422,29 +422,41 @@ DomoticzUpdateTimer \<your-secs\> | 2.0.7 | Send status to Domoticz between ever
 ### WS2812 Led strip/ring
 Command | Version | Description
 ------- | ------- | -----------
-Color | 4.0.0 | Show current strip/ring color setting as RRGGBB
-Color \<RRGGBB\> | 4.0.0 | Set strip/ring color to RRGGBB hexadecimal value
-Dimmer | 4.0.0 | Show current dimmer setting from 0 to 100%
-Dimmer 0 - 100 | 4.0.0 | Set dimmer value from 0 to 100%
-Fade | 4.0.0 | Show current color fade state
-Fade Off | 4.0.0 | (default) Do not use fade while changing colors
-Fade On | 4.0.0 | Use fade while changing colors
-Fade 0 | 4.0.0 | (default) Do not use fade while changing colors
-Fade 1 | 4.0.0 | Use fade while changing colors
-Led1 - Led\<pixelcount\> | 4.0.0 | Show specific led current color as RRGGBB
-Led1 - Led\<pixelcount\> \<RRGGBB\> | 4.0.0 | Set specific led to desired color RRGGBB
-LedTable | 4.0.0 | Show current Led table color correction state
-LedTable Off | 4.0.0 | (default) Do not use Led table for color correction
-LedTable On | 4.0.0 | Use Led table for color correction
-LedTable 0 | 4.0.0 | (default) Do not use Led table for color correction
-LedTable 1 | 4.0.0 | Use Led table for color correction
-Pixels | 4.0.0 | Show current pixel count
-Pixels \<count\> | 4.0.0 | Set amount of pixels in strip or ring up to 256
-Scheme | 4.0.0 | Show current selected scheme
-Scheme 0 | 4.0.0 | (default) Use single color for all leds in strip/ring
-Scheme 1 | 4.0.0 | Show clock
-Speed | 4.0.0 | Show current fade speed selection
-Speed 1 - 5 | 4.0.0 | Select desired fade speed from 1 = fast to 5 = slow
+Color | 3.2.9 | Show current strip/ring color setting as RRGGBB
+Color \<RRGGBB\> | 3.2.9 | Set strip/ring color to RRGGBB hexadecimal value
+Dimmer | 3.2.9 | Show current dimmer setting from 0 to 100%
+Dimmer 0 - 100 | 3.2.9 | Set dimmer value from 0 to 100%
+Fade | 3.2.9 | Show current color fade state
+Fade Off | 3.2.9 | (default) Do not use fade while changing colors
+Fade On | 3.2.9 | Use fade while changing colors
+Fade 0 | 3.2.9 | (default) Do not use fade while changing colors
+Fade 1 | 3.2.9 | Use fade while changing colors
+Led1 - Led\<pixelcount\> | 3.2.9 | Show specific led current color as RRGGBB
+Led1 - Led\<pixelcount\> \<RRGGBB\> | 3.2.9 | Set specific led to desired color RRGGBB
+LedTable | 3.2.9 | Show current Led table color correction state
+LedTable Off | 3.2.9 | (default) Do not use Led table for color correction
+LedTable On | 3.2.9 | Use Led table for color correction
+LedTable 0 | 3.2.9 | (default) Do not use Led table for color correction
+LedTable 1 | 3.2.9 | Use Led table for color correction
+Pixels | 3.2.9 | Show current pixel count
+Pixels \<count\> | 3.2.9 | Set amount of pixels in strip or ring up to 256
+Scheme | 3.2.9 | Show current selected scheme
+Scheme 0 | 3.2.9 | (default) Use single color for all leds in strip/ring
+Scheme 1 | 3.2.10 | Start wakeup light
+Scheme 2 | 3.2.10 | Show clock
+Scheme 3 | 3.2.10 | Show incandescent pattern
+Scheme 4 | 3.2.10 | Show rgb pattern
+Scheme 5 | 3.2.10 | Show Christmas pattern
+Scheme 6 | 3.2.10 | Show Hanukkah pattern
+Scheme 7 | 3.2.10 | Show Kwanzaa pattern
+Scheme 8 | 3.2.10 | Show rainbow pattern
+Scheme 9 | 3.2.10 | Show fire pattern
+Speed | 3.2.9 | Show current fade speed selection
+Speed 1 - 5 | 3.2.9 | Select desired fade speed from 1 = fast to 5 = slow
+Wakeup | 3.2.10 | Show current wake up light duration in seconds
+Wakeup 1 - 3600 | 3.2.10 | Set wake up light duration in seconds
+Width | 3.2.10 | Show current led group width
+Width 0 - 4 | 3.2.10 | Set led group width used by Schemes 3 - 9
 
 ### Optional
 Command | Version | Description
