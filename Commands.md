@@ -13,7 +13,7 @@ The following command tables are available:
 - MQTT
 - Logging
 - Sonoff Pow only
-- [Domoticz][]
+- [Domoticz][id1]
 - WS2812 led string
 - Next Generation (v4.0)
 - Optional
@@ -375,7 +375,7 @@ VoltageLow off | 2.0.6 | (default) Disable voltage low threshold
 VoltageLow 0 | 2.0.6 | (default) Disable voltage low threshold
 VoltageLow \<voltage\> | 2.0.6 | Set voltage low threshold value
 
-### [Domoticz]
+### [id1]: Domoticz
 Command | Version | Description
 ------- | ------- | -----------
 DomoticzIdx | 2.0.7 | Show current Domoticz relay1 index
