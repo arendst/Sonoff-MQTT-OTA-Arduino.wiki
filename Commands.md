@@ -197,6 +197,7 @@ SaveState 1 | 2.0.3 | (default) Save power changes and set relay after restart
 SaveState 0 | 2.0.3 | Do not save power changes and do not set relay after restart
 Sleep | 3.2.12 | Show current sleep state as 0 (Off) or duration of up to 250 mSec
 Sleep off | 3.2.12 | Turn sleep off
+Sleep 0 | 3.2.12 | Turn sleep off
 Sleep 1 - 250 | 3.2.12 | Set sleep duration from 1 to 250 mSec to enable energy saving
 Status | | Show abbreviated status information
 Status 0 | 1.0.15 | Show all status information
