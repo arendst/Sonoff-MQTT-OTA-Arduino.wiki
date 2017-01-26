@@ -13,7 +13,7 @@ The following command tables are available:
 - MQTT
 - Logging
 - Sonoff Pow only
-- [Domoticz](### Domoticz)
+- [Domoticz](#domoticz)
 - WS2812 led string
 - Next Generation (v4.0)
 - Optional
