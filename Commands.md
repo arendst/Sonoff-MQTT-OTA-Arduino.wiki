@@ -8,15 +8,15 @@ Use [this link](https://docs.google.com/spreadsheets/d/1JZc5GuVlFEYafDTJu1cxwqsM
 
 The following command tables are available:
 - Main
-- Management
-- Wifi
-- MQTT
-- Logging
-- Sonoff Pow only
+- [Management](#management)
+- [Wifi](#wifi)
+- [MQTT](#mqtt)
+- [Logging](#logging)
+- [Sonoff Pow only](#sonoff-pow)
 - [Domoticz](#domoticz)
-- WS2812 led string
-- Next Generation (v4.0)
-- Optional
+- [WS2812 led string](#ws2812-led-string)
+- [Next Generation (v4.0)](#next-generation-(v4.0))
+- [Optional](#optional)
 
 ### Main
 Command | Version | Description
@@ -421,7 +421,7 @@ DomoticzUpdateTimer off | 2.0.7 | (default) Disable sending interrim Domoticz st
 DomoticzUpdateTimer 0 | 2.0.7 | (default) Disable sending interrim Domoticz status
 DomoticzUpdateTimer \<your-secs\> | 2.0.7 | Send status to Domoticz between every 1 and 3600 seconds
 
-### WS2812 Led strip/ring
+### WS2812 Led string
 Command | Version | Description
 ------- | ------- | -----------
 Color | 3.2.9 | Show current strip/ring color setting as RRGGBB
