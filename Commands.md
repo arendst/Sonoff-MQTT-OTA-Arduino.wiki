@@ -12,10 +12,10 @@ The following command tables are available:
 - [Wifi](#wifi)
 - [MQTT](#mqtt)
 - [Logging](#logging)
-- [Sonoff Pow only](#sonoff-pow)
+- [Sonoff Pow specific](#sonoff-pow)
 - [Domoticz](#domoticz)
 - [WS2812 led string](#ws2812-led-string)
-- [Next Generation (v4.0)](#next-generation-(v4.0))
+- [Next Generation specific](#next-generation)
 - [Optional](#optional)
 
 ### Main
@@ -460,7 +460,7 @@ Wakeup 1 - 3600 | 3.2.10 | Set wake up light duration in seconds
 Width | 3.2.10 | Show current led group width
 Width 0 - 4 | 3.2.10 | Set led group width used by Schemes 3 - 9
 
-### Next Generation (v4.0)
+### Next Generation
 Command | Version | Description
 ------- | ------- | -----------
 Modules | 4.0.0 | Show available modules by name and index
