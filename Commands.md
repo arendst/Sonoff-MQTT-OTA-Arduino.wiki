@@ -13,7 +13,9 @@ The following command tables are available:
 - MQTT
 - Logging
 - Sonoff Pow only
-- Domoticz
+- [Domoticz][]
+- WS2812 led string
+- Next Generation (v4.0)
 - Optional
 
 ### Main
@@ -373,7 +375,7 @@ VoltageLow off | 2.0.6 | (default) Disable voltage low threshold
 VoltageLow 0 | 2.0.6 | (default) Disable voltage low threshold
 VoltageLow \<voltage\> | 2.0.6 | Set voltage low threshold value
 
-### Domoticz
+### [Domoticz]
 Command | Version | Description
 ------- | ------- | -----------
 DomoticzIdx | 2.0.7 | Show current Domoticz relay1 index
@@ -457,6 +459,16 @@ Wakeup | 3.2.10 | Show current wake up light duration in seconds
 Wakeup 1 - 3600 | 3.2.10 | Set wake up light duration in seconds
 Width | 3.2.10 | Show current led group width
 Width 0 - 4 | 3.2.10 | Set led group width used by Schemes 3 - 9
+
+### Next Generation (v4.0)
+Command | Version | Description
+------- | ------- | -----------
+Modules | 4.0.0 | Show available modules by name and index
+Module | 4.0.0 | Show active module by name and index
+Module \<index\> | 4.0.0 | Switch to selected module and restart
+Gpios | 4.0.0 | Show available sensors and devices by name and index for user selection
+Gpio | 4.0.0 | Show current GPIO usage for current module
+Gpio\<pin\> \<sensor\> | 4.0.0 | Select sensor to be connected to \<pin\>
 
 ### Optional
 Command | Version | Description
