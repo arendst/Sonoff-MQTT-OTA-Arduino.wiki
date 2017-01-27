@@ -405,21 +405,24 @@ DomoticzInTopic \<your-topic\> | 2.0.7 | Set Domoticz MQTT In Topic and restart
 DomoticzKeyIdx | 2.0.7 | Show current Domoticz key1 index
 DomoticzKeyIdx 0 | 2.0.7 | (default) Disable use of key1 index
 DomoticzKeyIdx \<idx\> | 2.0.7 | Set Domoticz key1 index. To use it you'll need to enable ButtonTopic too
-DomoticzKeyIdx1 | 3.1.1 | Show current Domoticz key1 index
-DomoticzKeyIdx1 0 | 3.1.1 | (default) Disable use of key1 index
-DomoticzKeyIdx1 \<idx\> | 3.1.1 | Set Domoticz key1 index. To use it you'll need to enable ButtonTopic too
-DomoticzKeyIdx2 | 3.1.1 | Show current Domoticz key2 index
-DomoticzKeyIdx2 0 | 3.1.1 | (default) Disable use of key2 index
-DomoticzKeyIdx2 \<idx\> | 3.1.1 | Set Domoticz key2 index. To use it you'll need to enable ButtonTopic too
-DomoticzKeyIdx3 | 3.1.1 | Show current Domoticz key3 index
-DomoticzKeyIdx3 0 | 3.1.1 | (default) Disable use of key3 index
-DomoticzKeyIdx3 \<idx\> | 3.1.1 | Set Domoticz key3 index. To use it you'll need to enable ButtonTopic too
-DomoticzKeyIdx4 | 3.1.1 | Show current Domoticz key4 index
-DomoticzKeyIdx4 0 | 3.1.1 | (default) Disable use of key4 index
-DomoticzKeyIdx4 \<idx\> | 3.1.1 | Set Domoticz key4 index. To use it you'll need to enable ButtonTopic too
+DomoticzKeyIdx\<index\> | 3.1.1 | Show current Domoticz key1 to key4 index
+DomoticzKeyIdx\<index\> 0 | 3.1.1 | (default) Disable use of key1 to key4 index
+DomoticzKeyIdx\<index\> \<idx\> | 3.1.1 | Set Domoticz key1 to key4 index. To use it you'll need to enable ButtonTopic too
 DomoticzOutTopic | 2.0.7 | Show current Domoticz MQTT Out Topic
 DomoticzOutTopic 1 | 2.0.7 | Reset Domoticz MQTT Out Topic to ```user_config.h``` value and restart
 DomoticzOutTopic \<your-topic\> | 2.0.7 | Set Domoticz MQTT Out Topic and restart
+DomoticzSensorIdx | 3.9.3 | Show current Domoticz sensor1 index
+DomoticzSensorIdx 0 | 3.9.3 | (default) Disable use of sensor1 index
+DomoticzSensorIdx \<idx\> | 3.9.3 | Set Domoticz sensor1 index.
+DomoticzSensorIdx\<index\> | 3.9.3 | Show current Domoticz sensor1 to sensor5 index
+DomoticzSensorIdx\<index\> 0 | 3.9.3 | (default) Disable use of sensor1 to sensor5 index
+DomoticzSensorIdx\<index\> \<idx\> | 3.9.3 | Set Domoticz sensor1 to sensor5 index.
+DomoticzSwitchIdx | 3.9.3 | Show current Domoticz switch1 index
+DomoticzSwitchIdx 0 | 3.9.3 | (default) Disable use of switch1 index
+DomoticzSwitchIdx \<idx\> | 3.9.3 | Set Domoticz switch1 index. To use it you'll need to enable SwitchTopic too
+DomoticzSwitchIdx\<index\> | 3.9.3 | Show current Domoticz switch1 to switch4 index
+DomoticzSwitchIdx\<index\> 0 | 3.9.3 | (default) Disable use of switch1 to switch4 index
+DomoticzSwitchIdx\<index\> \<idx\> | 3.9.3 | Set Domoticz switch1 to switch4 index. To use it you'll need to enable SwitchTopic too
 DomoticzUpdateTimer | 2.0.7 | Show current Domoticz update timer value in seconds
 DomoticzUpdateTimer off | 2.0.7 | (default) Disable sending interrim Domoticz status
 DomoticzUpdateTimer 0 | 2.0.7 | (default) Disable sending interrim Domoticz status
