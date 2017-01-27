@@ -386,19 +386,10 @@ DomoticzIdx | 2.0.7 | Show current Domoticz relay1 index
 DomoticzIdx off | 2.0.7 | (default) Disable use of Domoticz
 DomoticzIdx 0 | 2.0.7 | (default) Disable use of Domoticz
 DomoticzIdx \<idx\> | 2.0.7 | Set Domoticz relay1 index
-DomoticzIdx1 | 3.1.1 | Show current Domoticz relay1 index
-DomoticzIdx1 off | 3.1.1 | (default) Disable use of Domoticz
-DomoticzIdx1 0 | 3.1.1 | (default) Disable use of Domoticz
-DomoticzIdx1 \<idx\> | 3.1.1 | Set Domoticz relay1 index
-DomoticzIdx2 | 3.1.1 | Show current Domoticz relay2 index
-DomoticzIdx2 0 | 3.1.1 | (default) Disable Domoticz relay2 index
-DomoticzIdx2 \<idx\> | 3.1.1 | Set Domoticz relay2 index
-DomoticzIdx3 | 3.1.1 | Show current Domoticz relay3 index
-DomoticzIdx3 0 | 3.1.1 | (default) Disable Domoticz relay3 index
-DomoticzIdx3 \<idx\> | 3.1.1 | Set Domoticz relay3 index
-DomoticzIdx4 | 3.1.1 | Show current Domoticz relay4 index
-DomoticzIdx4 0 | 3.1.1 | (default) Disable Domoticz relay4 index
-DomoticzIdx4 \<idx\> | 3.1.1 | Set Domoticz relay4 index
+DomoticzIdx\<index\> | 3.1.1 | Show current Domoticz relay1 to relay4 index
+DomoticzIdx\<index\> off | 3.1.1 | (default) Disable use of Domoticz
+DomoticzIdx\<index\> 0 | 3.1.1 | (default) Disable use of Domoticz
+DomoticzIdx\<index\> \<idx\> | 3.1.1 | Set Domoticz relay1 to relay4 index
 DomoticzInTopic | 2.0.7 | Show current Domoticz MQTT In Topic
 DomoticzInTopic 1 | 2.0.7 | Reset Domoticz MQTT In Topic to ```user_config.h``` value and restart
 DomoticzInTopic \<your-topic\> | 2.0.7 | Set Domoticz MQTT In Topic and restart
