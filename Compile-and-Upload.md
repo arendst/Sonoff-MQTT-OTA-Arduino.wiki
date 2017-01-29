@@ -15,9 +15,14 @@ Load the file ```sonoff.ino``` into the IDE.
 
 Update ```user_config.h``` with your specific MODULE (SONOFF, SONOFF_2, SONOFF_POW, MOTOR_CAC or ELECTRO_DRAGON) until version 4, Wifi and MQTT parameters.
 
-Verify and/or compile the project and upload once to sonoff using the serial connection as shown in [Peter Scargill's blog](http://tech.scargill.net/itead-slampher-and-sonoff). See below for specific Sonoff Module information.
-<img alt="Connection diagram" src="https://github.com/arendst/arendst.github.io/blob/master/media/ProgramESP8266.jpg" height="260" /><br/> 
+Verify and/or compile the project and upload once to your sonoff using the serial connection as shown in [Peter Scargill's blog](http://tech.scargill.net/itead-slampher-and-sonoff). See below for specific Sonoff Module information.
 
+### Sonoff Basic
+
+<img alt="Connection diagram" src="https://github.com/arendst/arendst.github.io/blob/master/media/ProgramESP8266.jpg" height="260" /><br/>
+
+*Note:* newer version of the Sonoff module consist of five pins below the button. Follow the image above and ignore the pin furthest to the Button.
+  
 **Do not connect AC power during the flash cable connection**. 
 
 ### Sonoff RF
