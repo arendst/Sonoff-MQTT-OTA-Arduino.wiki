@@ -452,7 +452,7 @@ Scheme 7 | 3.2.10 | Show Kwanzaa pattern
 Scheme 8 | 3.2.10 | Show rainbow pattern
 Scheme 9 | 3.2.10 | Show fire pattern
 Speed | 3.2.9 | Show current fade speed selection
-Speed 1 - 5 | 3.2.9 | Select desired fade speed from 1 = fast to 5 = slow
+Speed 1 - 5 | 3.2.9 | Select desired fade speed from 1 = slow to 5 = fast
 Wakeup | 3.2.10 | Show current wake up light duration in seconds
 Wakeup 1 - 3600 | 3.2.10 | Set wake up light duration in seconds
 Width | 3.2.10 | Show current led group width
