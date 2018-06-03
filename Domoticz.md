@@ -13,7 +13,7 @@ Configure MQTT and Virtual Sensor hardware
 1. On the hardware page add Type ```MQTT Client Gateway with LAN interface```
     1. Give it a name
     2. Configure the interface with access to your MQTT server (```Remote Address```, ```Port```, ```Username``` and ```Password```)
-    3. Set the ```Public Topic``` to flat (which seems to relate to ```out``` in the select field)
+    3. Set the ```Publish Topic``` to flat (which seems to relate to ```out``` in the select field)
 2. On the hardware page add Type ```Dummy (used for virtual switches)```
     1. Give it a name
 3. Make a new virtual switch to be used with Sonoff by clicking ```Create Virtual Sensors```
