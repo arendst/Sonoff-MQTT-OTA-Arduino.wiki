@@ -1,4 +1,5 @@
 <img alt="Sonoff" src="https://github.com/arendst/arendst.github.io/blob/master/media/domoticz2.jpg" width="250" align="right" /> 
+This page is now out of date. Refer to [this page](https://github.com/arendst/Sonoff-Tasmota/wiki/Domoticz) instead.
 Sonoff supports Domoticz MQTT 'out of the box'. Find below the procedure to start using it.
 
 ## Assumptions
