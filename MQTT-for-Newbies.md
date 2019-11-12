@@ -4,7 +4,7 @@
 
 Here is a diagram showing the connection phase and the 4 network transactions required to turn a sonoff device on.   
 
-![mqtt flow](http://alt.pbeirne.com/images/sonoff_cmnd_flow.jpg)
+![mqtt flow](http://alt.pbeirne.com/images/sonoff_cmnd_flow.png)
 
 In a typical setup, you'll have multiple Sonoff's (or other devices using this project's code) on the left hand side.  
 ![mqtt flow multiple devices](http://alt.pbeirne.com/images/sonoff_cmnd_flow2.png)
@@ -18,7 +18,7 @@ There are lots of ways to control your devices. One typically uses a laptop/desk
 |`stat`|the Sonoffs|report back status or configuration message}
 |`tele`|some Sonoffs (like temperature measuring devices)|report unsolicited telemetry info at periodic intervals|
 
-<style type="text/css"> .codehilite {padding: 5px 15px;  background: #e0e0e0; } </style>
+<!-- <style type="text/css"> .codehilite {padding: 5px 15px;  background: #e0e0e0; } </style> -->
 
 ## Programming examples for the Sonoff-MQTT-OTA-Arduino
 
@@ -125,7 +125,7 @@ Let's turn the lights on, wait a few seconds, turn them off, check the status an
 import paho.mqtt.client as mqtt, time, sys
 
 last_topic = ""
-lasy_payload = ""
+last_payload = ""
 
 # main
 def on_connect(client, userdata, flags, rc):
